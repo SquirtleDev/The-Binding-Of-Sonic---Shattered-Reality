@@ -44,93 +44,273 @@ enum PixelArt {
         "E": UIColor(red: 0.10, green: 0.85, blue: 0.45, alpha: 1),
     ]
 
-    // Blue hedgehog hero, two run frames (legs/shoes swap, spikes bounce).
+
+    // Genesis-style blue hedgehog hero: big head spikes, tan belly/arms,
+    // white gloves, red shoes with white stripe. Two run frames + spin ball.
     static func player(frame: Int) -> SKTexture {
         let legsA = [
-            ".....RR....RR...",
-            "....RWWRR.RWWRR..",
-            "...RRRRR..RRRRR..",
+            "......TT....TT..........",
+            ".....WW......WW.........",
+            "....RRRR....RRRR........",
+            "...RWWRRR..RWWRRR.......",
+            "..RRRRRR....RRRRRR......",
         ]
         let legsB = [
-            "....RR......RR..",
-            "...RWWRR...RWWRR.",
-            "..RRRRR.....RRRR.",
+            ".......TTTT.............",
+            "......WW..WW............",
+            ".....RRRR..RRRR.........",
+            "....RWWRRRRWWRRR........",
+            "...RRRRR....RRRR........",
         ]
+        let arm = frame == 0 ? "..TTBBBBBBBBBBTT...." : "...TBBBBBBBBBBT....."
         let map = [
-            "....DD......DD....",
-            "...DBBD....DBBD...",
-            "..DBBBD..DBBBD....",
-            ".DBBBBBBBBBBBD....",
-            "DBBBBBBBBBBBBBD...",
-            "DBBWWBBBBBWWBBD...",
-            ".DBWKBBBBBKWBD....",
-            "..DBBBBBBBBBD.....",
-            "...DTTTTTTTD......",
-            "..DTTKTTTTTTD.....",
-            "...DTTTTTTD.......",
-            "....BBBBBB........",
-            "...BB.TT.BB.......",
+            "....DDD........DDD......",
+            "..DDBBBDD....DDBBBDD....",
+            ".DBBBBBBBDDDBBBBBBBD....",
+            "DBBBBBBBBBBBBBBBBBBBD...",
+            "DBBBBBBBBBBBBBBBBBBBBD..",
+            ".DBBBBWWWWWWWWBBBBBBD...",
+            "..DBBWWKKWWKKWWBBBD.....",
+            "..DBBWWKKWWKKWWBBD......",
+            "...DBBTTTTTTTTBBD.......",
+            "....DBTTKTTTTBBD........",
+            ".....DBTTTTTTBD.........",
+            "......BBBBBBBB..........",
+            arm,
+            "....WW.TTTTTT.WW........",
+            ".......TTTTTT...........",
+            ".......BBBBBB...........",
         ] + (frame == 0 ? legsA : legsB)
-        return texture("player\(frame)", map: map, palette: basePalette)
+        return texture("gen-player\(frame)", map: map, palette: basePalette)
     }
-
-    // Robot enemy, body color swapped per kind, two frames (antenna/feet).
-    static func enemy(kind: String, frame: Int) -> SKTexture {
-        let body: UIColor
-        switch kind {
-        case "shooter": body = basePalette["P"]!
-        case "dasher": body = basePalette["O"]!
-        case "tank": body = UIColor(red: 0.32, green: 0.34, blue: 0.40, alpha: 1)
-        case "splitter", "mini": body = basePalette["G"]!
-        case "orbiter": body = basePalette["C"]!
-        default: body = basePalette["R"]!
-        }
-        var palette = basePalette; palette["X"] = body
-        let antenna = frame == 0 ? ".......YY......." : "......Y..Y......"
-        let feet = frame == 0 ? ["...SS......SS...", "..SSSS....SSSS.."] : ["....SS....SS....", "...SSSS..SSSS..."]
-        let map = [
-            antenna,
-            ".......SS.......",
-            "....SSSSSSSS....",
-            "..SSXXXXXXXXSS..",
-            ".SXXXXXXXXXXXXS.",
-            ".XXYYXXXXXXYYXX.",
-            ".XXYKXXXXXXKYXX.",
-            ".XXXXXXXXXXXXXX.",
-            "..XXXKKKKKKXXX..",
-            "..XXKXKXXKXKXX..",
-            "...XXXXXXXXXX...",
-            "..SXXXXXXXXXXS..",
-            "..SS.XXXXXX.SS..",
-            ".....XXXXXX.....",
-        ] + feet
-        return texture("enemy-\(kind)-\(frame)", map: map, palette: palette)
-    }
-
-    static func boss(frame: Int) -> SKTexture {
-        let crown = frame == 0
-            ? ["..M....M....M....M..", ".MMM..MMM..MMM..MMM."]
-            : [".MMM..MMM..MMM..MMM.", "..M....M....M....M.."]
-        let map = crown + [
-            "..PPPPPPPPPPPPPPPP..",
-            ".PPPPPPPPPPPPPPPPPP.",
-            "PPYYPPPPPPPPPPPPYYPP",
-            "PPYKPPPPPPPPPPPPKYPP",
-            "PPPPPPPPPPPPPPPPPPPP",
-            ".PPPPKKKKKKKKKKPPPP.",
-            ".PPPKWKWKWKWKWKPPPP.",
-            "..PPKKKKKKKKKKKKPP..",
-            "...PPPPPPPPPPPPPP...",
-            "..SPPPPPPPPPPPPPPS..",
-            ".SS.PPPPPPPPPPPP.SS.",
-            ".SS..PPPPPPPPPP..SS.",
-            "......PPPPPPPP......",
-            ".....SSS....SSS.....",
-            "....SSSSS..SSSSS....",
+    static func spin(frame: Int) -> SKTexture {
+        let map = frame == 0 ? [
+            ".....DDDDDD.....",
+            "...DDBBBBBBDD...",
+            "..DBBWWBBBBBBD..",
+            ".DBWBBBBBBBBBBD.",
+            ".BBBBBBDDBBBBBB.",
+            "BBBBBBDDDDBBBBBB",
+            "BBBBBDDDDBBBBBBB",
+            ".BBBBDDBBBBBBBD.",
+            ".DBBBBBBBBBBBD..",
+            "..DBBBBBBBBBD...",
+            "...DDBBBBBBDD...",
+            ".....DDDDDD.....",
+        ] : [
+            ".....DDDDDD.....",
+            "...DDBBBBBBDD...",
+            "..DBBBBBBBWWBD..",
+            ".DBBBBBBBBBBWBD.",
+            ".BBBBBBDDBBBBBB.",
+            "BBBBBBDDDDBBBBBB",
+            "BBBBBDDDDBBBBBBB",
+            ".BBBBDDBBBBBBBD.",
+            ".DBBBBBBBBBBBD..",
+            "..DBBBBBBBBBD...",
+            "...DDBBBBBBDD...",
+            ".....DDDDDD.....",
         ]
-        return texture("boss\(frame)", map: map, palette: basePalette)
+        return texture("gen-spin\(frame)", map: map, palette: basePalette)
     }
 
+
+    // Genesis badnik-style enemies: motobug, crab cannon, bee, caterpillar,
+    // bat, armored rhino. Two animation frames each (wheels/wings/legs).
+    static func enemy(kind: String, frame: Int) -> SKTexture {
+        let maps: [String: [String]] = [
+            "chaser": [
+                "......KKKKKK......",
+                "....KKRRRRRRKK....",
+                "...KRRWWRRRRRRK...",
+                "..KRWRRRRRRRRRRK..",
+                "..KRRRRKKKKRRRRK..",
+                ".SKRRRKYYYKRRRKS..",
+                ".SSKRRKYKYKRRKSS..",
+                "..SKRRRKKKKRRKS...",
+                "...KKSSSSSSSSKK...",
+                "....KSSKSSKSSK....",
+                "...KKKKKKKKKKKK...",
+                "..KSSKSSSSSSKSSK..",
+                "..KSK.KSSSSK.KSK..",
+                "...KK.KSSSSK.KK...",
+                "......KKKKKK......",
+            ],
+            "shooter": [
+                ".RR..........RR.",
+                "RWWRR......RRWWR",
+                "RWRRR.KKKK.RRRWR",
+                ".RRR.KPPPPK.RRR.",
+                "..RRKPPPPPPKRR..",
+                "...KPPYYPPYYK...",
+                "..KPPYKPPKYPK...",
+                "..KPPPPPPPPPPK..",
+                "...KPPKKKKPPK...",
+                "....KKSSSSKK....",
+                "...KSSKSSKSSK...",
+                "..KK.K.KK.K.KK..",
+                ".KK..K.KK.K..KK.",
+            ],
+            "dasher": [
+                frame == 0 ? ".WWWW......WWWW." : "..WW........WW..",
+                frame == 0 ? "WWCCWW....WWCCWW" : ".WCCW......WCCW.",
+                "..WW..KKKK..WW..",
+                ".....KYYYYK.....",
+                "....KYKKKKYK....",
+                "...KYYKYYKYYK...",
+                "...KYYYYYYYYK.S.",
+                "....KKKKKKKK.SS.",
+                "...KYYKYYKYYK...",
+                "...KYYYYYYYYK...",
+                "....KYKYYKYK....",
+                ".....KKKKKK.....",
+                "......K..K......",
+            ],
+            "splitter": [
+                "..KKKK...KKKK...KKKK..",
+                ".KGGGGK.KGGGGK.KGGGGK.",
+                "KGWWGGKGWGGGGKGWGGGGGK",
+                "KGWKGGKGGGGGGKGGGGGGGK",
+                ".KGGGGKKGGGGKKGGGGGGK.",
+                "..KKKKK.KKKK..KKKKKK..",
+                "...K.K...K.K...K..K...",
+            ],
+            "mini": [
+                "...KKKK...",
+                ".KKGGGGKK.",
+                "KGWWGGGGGK",
+                "KGWKGGGGGK",
+                ".KGGGGGGK.",
+                "..KKKKKK..",
+                "...K..K...",
+            ],
+            "orbiter": [
+                "KK............KK",
+                "KPPK........KPPK",
+                "KPPPK..KK..KPPPK",
+                ".KPPPKKPPKKPPPK.",
+                "..KPPPPPPPPPPK..",
+                "...KPYKPPKYPK...",
+                "...KPPPPPPPPK...",
+                "....KPKKKKPK....",
+                ".....KKKKKK.....",
+                "......K..K......",
+            ],
+            "tank": [
+                ".......WW.......",
+                "......WWWW......",
+                ".....KSSSSK.....",
+                "...KKSSSSSSKK...",
+                "..KSSWWSSWWSSK..",
+                ".KSSWKSSKSWKSSK.",
+                ".KSSSSSSSSSSSSK.",
+                "KSSKSSSSSSSSKSSK",
+                "KSK.KSSSSSSK.KSK",
+                "KK..KKKKKKKK..KK",
+                "....KSSKSSK.....",
+                "...KKK.K.KKK....",
+            ],
+        ]
+        var map = maps[kind] ?? maps["chaser"]!
+        if frame == 1 && kind != "dasher" {
+            map.append("...K.K....K.K...")
+        } else if kind != "dasher" {
+            map.append("....K......K....")
+        }
+        return texture("gen-enemy-\(kind)-\(frame)", map: map, palette: basePalette)
+    }
+
+
+    // Egg-mech boss: dome cockpit, claw arms, thruster base.
+    static func boss(frame: Int) -> SKTexture {
+        let thruster = frame == 0
+            ? ["......OO....OO......", ".....OOOO..OOOO.....", "......OO....OO......"]
+            : [".....O.O....O.O.....", "....OO.OO..OO.OO....", "......OO....OO......"]
+        let map = [
+            "........KKKKKKKK........",
+            "......KKCCCCCCCCKK......",
+            ".....KCCWWCCCCCCCCK.....",
+            "....KCCWCCCCCCCCCCCK....",
+            "....KCCCCKKKKCCCCCCK....",
+            "...KKRRRRRRRRRRRRRRKK...",
+            "..KRRRRRRRRRRRRRRRRRRK..",
+            ".KRRYYRRRRRRRRRRRRYYRRK.",
+            ".KRYKRRRRRKKKKRRRRRKYK..",
+            "SKRRRRRRRKWWWWKRRRRRRRKS",
+            "SSKRRRRRKWWKKWWKRRRRRKSS",
+            ".SKRRRRRKWWWWWWKRRRRKS..",
+            "..KRRRRRRKKKKKKRRRRRK...",
+            "...KSSSSSSSSSSSSSSK.....",
+            "..KSSKSSSSSSSSSSKSSK....",
+            ".KSSK.KSSSSSSSSK.KSSK...",
+            ".KK....KKKKKKKK....KK...",
+            ".......KSSSSSSK.........",
+            "......KSSKSSKSSK........",
+        ] + thruster
+        return texture("gen-boss\(frame)", map: map, palette: basePalette)
+    }
+    static func monitor() -> SKTexture {
+        texture("monitor", map: [
+            ".SSSSSSSSSSSSSS.",
+            "SWSSSSSSSSSSSSWS",
+            "SS.KKKKKKKKKK.SS",
+            "SS.KCCCCCCCCK.SS",
+            "SS.KCCCCCCCCK.SS",
+            "SS.KCCCCCCCCK.SS",
+            "SS.KCCCCCCCCK.SS",
+            "SS.KKKKKKKKKK.SS",
+            "SWSSSSSSSSSSSSWS",
+            ".SSSSSSSSSSSSSS.",
+            "....SSSSSSSS....",
+            "...SSSSSSSSSS...",
+        ], palette: basePalette)
+    }
+    static func palm() -> SKTexture {
+        texture("palm", map: [
+            "..GGG..GGG..GGG...",
+            ".GGGGGGGGGGGGGGG..",
+            "GGG..GGGGG..GGGG..",
+            ".....GGGGG........",
+            ".......NN.........",
+            "......NNN.........",
+            "......NN..........",
+            ".....NNN..........",
+            ".....NN...........",
+            "....NNN...........",
+            "....NN............",
+            "...NNN............",
+            "...NN.............",
+            "..NNNN............",
+        ], palette: basePalette)
+    }
+    static func pillar() -> SKTexture {
+        texture("pillar", map: [
+            "NNNNNNNNNNNN",
+            "NWWNNNWWNNWN",
+            "NWWNNNWWNNWN",
+            "NNNWWNNNWWNN",
+            "NNNWWNNNWWNN",
+            "NWWNNNWWNNWN",
+            "NWWNNNWWNNWN",
+            "NNNWWNNNWWNN",
+            "NNNWWNNNWWNN",
+            "NWWNNNWWNNWN",
+            "NNNNNNNNNNNN",
+        ], palette: basePalette)
+    }
+    static func sparkle() -> SKTexture {
+        texture("sparkle", map: [
+            "....Y....",
+            "....Y....",
+            ".Y..Y..Y.",
+            "..YYYYY..",
+            "YYYYWYYYY",
+            "..YYYYY..",
+            ".Y..Y..Y.",
+            "....Y....",
+            "....Y....",
+        ], palette: basePalette)
+    }
     static func ring() -> SKTexture {
         texture("ring", map: [
             "...YYYY...",
