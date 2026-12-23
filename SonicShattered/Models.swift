@@ -41,12 +41,21 @@ let allItems: [ItemDef] = [
     ItemDef(id: "big", name: "Giant Ring Core", desc: "bigger, stronger shots", symbol: "⬤", price: 18),
     ItemDef(id: "dash", name: "Phase Boots", desc: "faster dash recharge", symbol: "»", price: 12),
     ItemDef(id: "luck", name: "Lucky Chao Bell", desc: "more drops", symbol: "♪", price: 12),
+    ItemDef(id: "bounce", name: "Bounce Pads", desc: "shots bounce off walls", symbol: "↩", price: 22),
+    ItemDef(id: "orbit", name: "Orbit Rings", desc: "2 orbiting guards", symbol: "☉", price: 26),
+    ItemDef(id: "vamp", name: "Vampire Fang", desc: "kills sometimes heal", symbol: "♠", price: 24),
+    ItemDef(id: "glass", name: "Glass Cannon", desc: "+2 dmg, -1 heart", symbol: "◇", price: 28),
+    ItemDef(id: "boots", name: "Spike Boots", desc: "dash hurts more, longer", symbol: "»", price: 16),
+    ItemDef(id: "echo", name: "Echo Bell", desc: "every 5th shot triple", symbol: "♫", price: 26),
 ]
 
 struct RunSave: Codable {
     var seed: UInt64; var chapter: Int; var floor: Int
     var hp: Int; var maxHp: Int; var rings: Int; var keys: Int; var bombs: Int
     var items: [String]
+    var clearedRooms: [String]? = nil
+    var claimedRooms: [String]? = nil
+    var unlockedRooms: [String]? = nil
 }
 
 struct ProgressSave: Codable {
