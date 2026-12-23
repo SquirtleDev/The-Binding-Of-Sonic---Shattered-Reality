@@ -22,7 +22,7 @@ struct GridPos: Hashable, Codable {
     var manhattan: Int { abs(x) + abs(y) }
 }
 
-enum RoomType: String, Codable { case start, normal, treasure, shop, boss }
+enum RoomType: String, Codable { case start, normal, treasure, shop, boss, challenge, devil, arcade }
 
 struct ItemDef {
     let id: String; let name: String; let desc: String; let symbol: String; let price: Int
@@ -47,12 +47,27 @@ let allItems: [ItemDef] = [
     ItemDef(id: "glass", name: "Glass Cannon", desc: "+2 dmg, -1 heart", symbol: "◇", price: 28),
     ItemDef(id: "boots", name: "Spike Boots", desc: "dash hurts more, longer", symbol: "»", price: 16),
     ItemDef(id: "echo", name: "Echo Bell", desc: "every 5th shot triple", symbol: "♫", price: 26),
+    ItemDef(id: "crit", name: "Crit Lens", desc: "20% crits x2.5", symbol: "◎", price: 24),
+    ItemDef(id: "chain", name: "Chain Spark", desc: "hits arc to nearby foe", symbol: "ϟ", price: 26),
+    ItemDef(id: "frost", name: "Frost Shard", desc: "shots slow badniks", symbol: "❄", price: 20),
+    ItemDef(id: "ember", name: "Ember Core", desc: "shots burn over time", symbol: "♨", price: 22),
+    ItemDef(id: "sniper", name: "Sniper Scope", desc: "faster, longer shots", symbol: "⌖", price: 18),
+    ItemDef(id: "regen", name: "Regen Ring", desc: "heal on room clears", symbol: "✚", price: 26),
+    ItemDef(id: "armor", name: "Armor Plating", desc: "25% to shrug off hits", symbol: "⛨", price: 24),
+    ItemDef(id: "greed", name: "Greed Idol", desc: "rings sometimes double", symbol: "♛", price: 20),
+    ItemDef(id: "bombbag", name: "Bomb Bag", desc: "+3 bombs, bigger blasts", symbol: "✸", price: 16),
+    ItemDef(id: "keyring", name: "Master Keyring", desc: "+2 keys, free treasure", symbol: "⚿", price: 22),
+    ItemDef(id: "chao", name: "Chao Buddy", desc: "a chao shoots for you", symbol: "☺", price: 28),
+    ItemDef(id: "supercharge", name: "Super Capacitor", desc: "Chaos Blast charges faster", symbol: "✪", price: 24),
 ]
 
 struct RunSave: Codable {
     var seed: UInt64; var chapter: Int; var floor: Int
     var hp: Int; var maxHp: Int; var rings: Int; var keys: Int; var bombs: Int
     var items: [String]
+    var character: String? = nil
+    var difficulty: String? = nil
+    var special: Double? = nil
     var clearedRooms: [String]? = nil
     var claimedRooms: [String]? = nil
     var unlockedRooms: [String]? = nil
@@ -63,6 +78,13 @@ struct ProgressSave: Codable {
     var bestFloor: Int = 0
     var wins: Int = 0
     var runs: Int = 0
+    var totalKills: Int? = nil
+    var seenItems: [String]? = nil
+    var achievements: [String]? = nil
+    var character: String? = nil
+    var difficulty: String? = nil
+    var shakeOn: Bool? = nil
+    var damageNumbersOn: Bool? = nil
 }
 
 enum SaveStore {
@@ -98,6 +120,17 @@ let chapterStory: [[String]] = [
      "End it. Then run home."],
 ]
 let bossNames = ["CRACKED GOLEM", "GEAR SERPENT", "SHADOW HEDGEHOG"]
+let floorBossNames = ["CRACKED GOLEM","PALM SENTINEL","CHECKER COLOSSUS","GEAR SERPENT","BOILER BRUTE","CLOCKWORK WIDOW","VOID EGG","MIRROR MAW","SHADOW HEDGEHOG"]
+let characterNames = ["sonic":"SONIC","tails":"TAILS","knuckles":"KNUCKLES","shadow":"SHADOW"]
+let characterDesc = ["sonic":"Balanced speed + rings","tails":"Fast, fragile, lucky","knuckles":"Slow tank, brutal dash","shadow":"Crits + fast dash, fragile"]
+let achievementDefs: [(String,String)] = [
+ ("first_clear","First Steps — clear a room"),("boss1","Boss Breaker — beat a boss"),
+ ("rich","Ring Rich — hold 50 rings"),("collector","Collector — 8 items in a run"),
+ ("flawless","Flawless Floor — no damage on a floor"),("secret","Secret Finder — open a secret room"),
+ ("devil","Deal Maker — take a devil deal"),("jackpot","Jackpot — win the arcade"),
+ ("elite","Elite Hunter — kill an elite"),("winner","Reality Restored — win a run"),
+ ("hardwin","Hardcore — win on Hard"),("blast","Chaos Blast — unleash the special"),
+]
 
 func + (a: CGPoint, b: CGPoint) -> CGPoint { CGPoint(x: a.x + b.x, y: a.y + b.y) }
 func - (a: CGPoint, b: CGPoint) -> CGPoint { CGPoint(x: a.x - b.x, y: a.y - b.y) }
