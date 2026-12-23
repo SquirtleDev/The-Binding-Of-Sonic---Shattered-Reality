@@ -1,0 +1,10940 @@
+{
+ "results": [
+  {
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "mode": "victory",
+   "chapter": 3,
+   "floor": 9,
+   "time": 835,
+   "hp": "2/2",
+   "rings": 166,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "kills": 917,
+   "damageTaken": 16,
+   "roomsCleared": 94,
+   "shots": 1829,
+   "hits": 1250,
+   "deaths": 0,
+   "itemsTaken": 49,
+   "crits": 214,
+   "chainHits": 946,
+   "specialsUsed": 47,
+   "elitesKilled": 47,
+   "gambles": 8,
+   "devilDeals": 4,
+   "rerolls": 6,
+   "barrelsBlown": 42,
+   "accuracy": "68%",
+   "rooms": 255
+  },
+  {
+   "seed": 8919,
+   "character": "sonic",
+   "difficulty": "normal",
+   "mode": "playing",
+   "chapter": 3,
+   "floor": 9,
+   "time": 900,
+   "hp": "11/12",
+   "rings": 252,
+   "items": [
+    "dash",
+    "keyring",
+    "boots",
+    "twin",
+    "chain",
+    "glass",
+    "heart",
+    "regen",
+    "heart",
+    "greed",
+    "pierce",
+    "big",
+    "rapid",
+    "magnet",
+    "keyring",
+    "chao",
+    "speed",
+    "power",
+    "crit",
+    "pierce",
+    "luck",
+    "boots",
+    "frost",
+    "frost",
+    "heart",
+    "homing",
+    "pierce",
+    "power",
+    "speed",
+    "heart",
+    "frost",
+    "keyring",
+    "boots",
+    "luck",
+    "chain",
+    "chao",
+    "chain",
+    "boots",
+    "luck",
+    "ember",
+    "regen",
+    "vamp",
+    "homing",
+    "crit",
+    "bombbag"
+   ],
+   "kills": 922,
+   "damageTaken": 43,
+   "roomsCleared": 95,
+   "shots": 1818,
+   "hits": 1472,
+   "deaths": 0,
+   "itemsTaken": 45,
+   "crits": 167,
+   "chainHits": 969,
+   "specialsUsed": 38,
+   "elitesKilled": 45,
+   "gambles": 6,
+   "devilDeals": 8,
+   "rerolls": 5,
+   "barrelsBlown": 39,
+   "accuracy": "81%",
+   "rooms": 258
+  },
+  {
+   "seed": 16838,
+   "character": "sonic",
+   "difficulty": "normal",
+   "mode": "playing",
+   "chapter": 3,
+   "floor": 8,
+   "time": 900,
+   "hp": "8/8",
+   "rings": 201,
+   "items": [
+    "speed",
+    "luck",
+    "regen",
+    "ember",
+    "frost",
+    "pierce",
+    "bombbag",
+    "keyring",
+    "bombbag",
+    "bounce",
+    "heart",
+    "boots",
+    "speed",
+    "luck",
+    "bounce",
+    "greed",
+    "heart",
+    "vamp",
+    "ember",
+    "orbit",
+    "chain",
+    "vamp",
+    "boots",
+    "big",
+    "chao",
+    "supercharge",
+    "luck",
+    "greed",
+    "boots",
+    "shield",
+    "power",
+    "power",
+    "bounce",
+    "armor",
+    "keyring",
+    "supercharge",
+    "bounce",
+    "glass",
+    "orbit",
+    "regen",
+    "orbit",
+    "power",
+    "rapid",
+    "bombbag",
+    "power",
+    "rapid"
+   ],
+   "kills": 695,
+   "damageTaken": 28,
+   "roomsCleared": 76,
+   "shots": 1529,
+   "hits": 1663,
+   "deaths": 0,
+   "itemsTaken": 46,
+   "crits": 0,
+   "chainHits": 436,
+   "specialsUsed": 37,
+   "elitesKilled": 40,
+   "gambles": 8,
+   "devilDeals": 7,
+   "rerolls": 4,
+   "barrelsBlown": 32,
+   "accuracy": "109%",
+   "rooms": 214
+  },
+  {
+   "seed": 24757,
+   "character": "sonic",
+   "difficulty": "normal",
+   "mode": "gameOver",
+   "chapter": 3,
+   "floor": 8,
+   "time": 722,
+   "hp": "0/2",
+   "rings": 99,
+   "items": [
+    "armor",
+    "bounce",
+    "frost",
+    "frost",
+    "heart",
+    "glass",
+    "power",
+    "chain",
+    "magnet",
+    "orbit",
+    "pierce",
+    "magnet",
+    "sniper",
+    "dash",
+    "orbit",
+    "greed",
+    "twin",
+    "chao",
+    "bombbag",
+    "vamp",
+    "twin",
+    "echo",
+    "glass",
+    "bounce",
+    "magnet",
+    "frost",
+    "shield",
+    "keyring",
+    "bombbag",
+    "sniper",
+    "glass",
+    "speed",
+    "ember",
+    "frost",
+    "speed",
+    "homing",
+    "dash",
+    "boots"
+   ],
+   "kills": 661,
+   "damageTaken": 21,
+   "roomsCleared": 72,
+   "shots": 1307,
+   "hits": 914,
+   "deaths": 1,
+   "itemsTaken": 38,
+   "crits": 0,
+   "chainHits": 381,
+   "specialsUsed": 26,
+   "elitesKilled": 38,
+   "gambles": 7,
+   "devilDeals": 3,
+   "rerolls": 4,
+   "barrelsBlown": 37,
+   "accuracy": "70%",
+   "rooms": 203
+  },
+  {
+   "seed": 32676,
+   "character": "sonic",
+   "difficulty": "normal",
+   "mode": "playing",
+   "chapter": 3,
+   "floor": 9,
+   "time": 900,
+   "hp": "6/6",
+   "rings": 359,
+   "items": [
+    "frost",
+    "regen",
+    "bounce",
+    "bombbag",
+    "pierce",
+    "boots",
+    "luck",
+    "vamp",
+    "echo",
+    "keyring",
+    "speed",
+    "magnet",
+    "homing",
+    "regen",
+    "greed",
+    "glass",
+    "echo",
+    "dash",
+    "keyring",
+    "rapid",
+    "big",
+    "speed",
+    "power",
+    "greed",
+    "frost",
+    "vamp",
+    "armor",
+    "twin",
+    "heart",
+    "magnet",
+    "crit",
+    "bounce",
+    "pierce",
+    "regen",
+    "luck",
+    "shield",
+    "chao",
+    "bombbag",
+    "power",
+    "bounce",
+    "regen",
+    "chain",
+    "ember",
+    "heart",
+    "ember",
+    "echo",
+    "glass",
+    "boots",
+    "rapid",
+    "keyring",
+    "big"
+   ],
+   "kills": 880,
+   "damageTaken": 27,
+   "roomsCleared": 93,
+   "shots": 1719,
+   "hits": 1970,
+   "deaths": 0,
+   "itemsTaken": 51,
+   "crits": 127,
+   "chainHits": 216,
+   "specialsUsed": 37,
+   "elitesKilled": 55,
+   "gambles": 12,
+   "devilDeals": 5,
+   "rerolls": 4,
+   "barrelsBlown": 46,
+   "accuracy": "115%",
+   "rooms": 276
+  },
+  {
+   "seed": 40595,
+   "character": "sonic",
+   "difficulty": "normal",
+   "mode": "gameOver",
+   "chapter": 1,
+   "floor": 2,
+   "time": 127,
+   "hp": "0/6",
+   "rings": 14,
+   "items": [
+    "echo",
+    "speed"
+   ],
+   "kills": 66,
+   "damageTaken": 13,
+   "roomsCleared": 9,
+   "shots": 229,
+   "hits": 178,
+   "deaths": 1,
+   "itemsTaken": 2,
+   "crits": 0,
+   "chainHits": 0,
+   "specialsUsed": 3,
+   "elitesKilled": 1,
+   "gambles": 1,
+   "devilDeals": 0,
+   "rerolls": 0,
+   "barrelsBlown": 6,
+   "accuracy": "78%",
+   "rooms": 33
+  }
+ ],
+ "snapshots": [
+  {
+   "chapter": 1,
+   "floor": 1,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 5,
+   "keys": 2,
+   "bombs": 1,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 20,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 53,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": null,
+   "bossPattern": null,
+   "chao": null,
+   "current": {
+    "x": -1,
+    "y": 0
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,2",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,3",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,3",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-4,3",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-1",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-1",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 626,
+    "y": 129
+   },
+   "enemies": [
+    {
+     "kind": "dasher",
+     "x": 607,
+     "y": 276,
+     "hp": 1.5,
+     "maxHp": 2.5,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "shooter",
+     "x": 295,
+     "y": 310,
+     "hp": 3,
+     "maxHp": 3,
+     "r": 27,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 369,
+     "y": 175,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 769,
+     "y": 370,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 1,
+   "hp": 4,
+   "maxHp": 6,
+   "rings": 11,
+   "keys": 2,
+   "bombs": 0,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 40,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 10,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": null,
+   "bossPattern": null,
+   "chao": null,
+   "current": {
+    "x": -1,
+    "y": -1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,3",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,3",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-4,3",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-1",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,-1",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 730,
+    "y": 383
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 840,
+     "y": 502,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 430,
+     "y": 494,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 448,
+     "y": 161,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 1,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 1,
+   "keys": 3,
+   "bombs": 0,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 60,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 10,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": null,
+   "bossPattern": null,
+   "chao": null,
+   "current": {
+    "x": -2,
+    "y": 2
+   },
+   "roomType": "arcade",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "arcade",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-2,3",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,3",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-4,3",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-1",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,-1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 824,
+    "y": 581
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "arcadeSlot",
+     "price": 5,
+     "hpCost": 0,
+     "choice": false,
+     "x": 667,
+     "y": 415
+    }
+   ],
+   "obstacles": [],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 1,
+   "hp": 5,
+   "maxHp": 6,
+   "rings": 6,
+   "keys": 6,
+   "bombs": 0,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 80,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 65,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "CRACKED GOLEM",
+   "bossPattern": "charge",
+   "chao": null,
+   "current": {
+    "x": -4,
+    "y": 3
+   },
+   "roomType": "boss",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "arcade",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-2,3",
+     "v": "devil",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-3,3",
+     "v": "challenge",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-4,3",
+     "v": "boss",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-2,-1",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,-1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 1141,
+    "y": 406
+   },
+   "enemies": [
+    {
+     "kind": "boss",
+     "x": 1082,
+     "y": 198,
+     "hp": 27,
+     "maxHp": 38,
+     "r": 72,
+     "elite": false,
+     "name": "CRACKED GOLEM",
+     "pattern": "charge",
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "chaser",
+     "x": 949,
+     "y": 390,
+     "hp": 2,
+     "maxHp": 3,
+     "r": 28,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "chaser",
+     "x": 950,
+     "y": 289,
+     "hp": 2,
+     "maxHp": 3,
+     "r": 28,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "spring",
+     "x": 520,
+     "y": 394,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 2,
+   "hp": 5,
+   "maxHp": 6,
+   "rings": 17,
+   "keys": 6,
+   "bombs": 2,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 100,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 31,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "CRACKED GOLEM",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 757,
+    "y": 292
+   },
+   "current": {
+    "x": 0,
+    "y": -1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,0",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,0",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,3",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-3",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,2",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 733,
+    "y": 219
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 737,
+     "y": 375
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 746,
+     "y": 373,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    },
+    {
+     "kind": "crate",
+     "x": 276,
+     "y": 494,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 496,
+     "y": 221,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 704,
+     "y": 223,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 927,
+     "y": 226,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 2,
+   "hp": 5,
+   "maxHp": 6,
+   "rings": 0,
+   "keys": 7,
+   "bombs": 2,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 120,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 100,
+   "specialMax": 100,
+   "specialReady": true,
+   "wave": 0,
+   "bossName": "CRACKED GOLEM",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 339,
+    "y": 290
+   },
+   "current": {
+    "x": 1,
+    "y": -1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,0",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "2,0",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,3",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-3",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "2,2",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 301,
+    "y": 345
+   },
+   "enemies": [
+    {
+     "kind": "chaser",
+     "x": 712,
+     "y": 352,
+     "hp": 3.5,
+     "maxHp": 3.5,
+     "r": 28,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "splitter",
+     "x": 650,
+     "y": 468,
+     "hp": 4.6,
+     "maxHp": 4.6,
+     "r": 32,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 801,
+     "y": 205,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    },
+    {
+     "kind": "crate",
+     "x": 429,
+     "y": 478,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 329,
+     "y": 206,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 916,
+     "y": 468,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 2,
+   "hp": 5,
+   "maxHp": 6,
+   "rings": 4,
+   "keys": 7,
+   "bombs": 1,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 140,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 80,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "CRACKED GOLEM",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 952,
+    "y": 204
+   },
+   "current": {
+    "x": 0,
+    "y": 2
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,3",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-3",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "2,2",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 1021,
+    "y": 189
+   },
+   "enemies": [
+    {
+     "kind": "lancer",
+     "x": 725,
+     "y": 221,
+     "hp": 2.1,
+     "maxHp": 4.6,
+     "r": 27,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "shooter",
+     "x": 985,
+     "y": 523,
+     "hp": 2.5,
+     "maxHp": 3.5,
+     "r": 27,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "shooter",
+     "x": 542,
+     "y": 340,
+     "hp": 3.5,
+     "maxHp": 3.5,
+     "r": 27,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [
+    {
+     "kind": "heart",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 530,
+     "y": 308
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "spikes",
+     "x": 744,
+     "y": 351,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 933,
+     "y": 499,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "barrel",
+     "x": 261,
+     "y": 197,
+     "w": 64,
+     "h": 64,
+     "hp": 1
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 2,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 13,
+   "keys": 7,
+   "bombs": 1,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 160,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 45,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "CRACKED GOLEM",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 217,
+    "y": 434
+   },
+   "current": {
+    "x": 2,
+    "y": 2
+   },
+   "roomType": "treasure",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,2",
+     "v": "challenge",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,3",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-3",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "2,2",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 157,
+    "y": 385
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 2,
+   "hp": 4,
+   "maxHp": 6,
+   "rings": 13,
+   "keys": 7,
+   "bombs": 1,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 180,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 45,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "CRACKED GOLEM",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 931,
+    "y": 324
+   },
+   "current": {
+    "x": -1,
+    "y": 0
+   },
+   "roomType": "arcade",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "arcade",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "devil",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,2",
+     "v": "challenge",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,3",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-3",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "2,2",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 923,
+    "y": 396
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "arcadeSlot",
+     "price": 5,
+     "hpCost": 0,
+     "choice": false,
+     "x": 667,
+     "y": 415
+    }
+   ],
+   "obstacles": [],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 3,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 12,
+   "keys": 8,
+   "bombs": 1,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 200,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 19,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "GEAR SERPENT",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 775,
+    "y": 377
+   },
+   "current": {
+    "x": -1,
+    "y": 0
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-1",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,2",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,1",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 826,
+    "y": 335
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 401,
+     "y": 459
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 445,
+     "y": 459
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 489,
+     "y": 459
+    },
+    {
+     "kind": "heart",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 445,
+     "y": 519
+    },
+    {
+     "kind": "bomb",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 463,
+     "y": 272
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 737,
+     "y": 375
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 632,
+     "y": 423
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 632,
+     "y": 327
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "lava",
+     "x": 435,
+     "y": 309,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 3,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 29,
+   "keys": 9,
+   "bombs": 2,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 220,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 10,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "GEAR SERPENT",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 715,
+    "y": 506
+   },
+   "current": {
+    "x": -2,
+    "y": -2
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,-1",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,1",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 642,
+    "y": 486
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 403,
+     "y": 309
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 1030,
+     "y": 526
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 948,
+     "y": 524
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 992,
+     "y": 524
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 1036,
+     "y": 524
+    },
+    {
+     "kind": "bomb",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 992,
+     "y": 584
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 737,
+     "y": 375
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 597,
+     "y": 375
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 735,
+     "y": 191,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    },
+    {
+     "kind": "rock",
+     "x": 884,
+     "y": 206,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 461,
+     "y": 200,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 3,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 41,
+   "keys": 9,
+   "bombs": 2,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 240,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 62,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "GEAR SERPENT",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 1060,
+    "y": 572
+   },
+   "current": {
+    "x": -2,
+    "y": 1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,-1",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,1",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 1098,
+    "y": 636
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "bomb",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 1156,
+     "y": 699
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "lava",
+     "x": 353,
+     "y": 216,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 913,
+     "y": 502,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 3,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 48,
+   "keys": 9,
+   "bombs": 3,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 260,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 0,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "GEAR SERPENT",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 608,
+    "y": 453
+   },
+   "current": {
+    "x": -1,
+    "y": 1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,-1",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,1",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 630,
+    "y": 387
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "barrel",
+     "x": 706,
+     "y": 350,
+     "w": 74,
+     "h": 74,
+     "hp": 1
+    },
+    {
+     "kind": "spikes",
+     "x": 400,
+     "y": 446,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 850,
+     "y": 219,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 393,
+     "y": 235,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 3,
+   "hp": 5,
+   "maxHp": 6,
+   "rings": 5,
+   "keys": 10,
+   "bombs": 7,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 280,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 61,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 2,
+   "bossName": "GEAR SERPENT",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 1045,
+    "y": 590
+   },
+   "current": {
+    "x": -3,
+    "y": -1
+   },
+   "roomType": "challenge",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,-1",
+     "v": "challenge",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-3,-2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 982,
+    "y": 609
+   },
+   "enemies": [
+    {
+     "kind": "sniper",
+     "x": 1111,
+     "y": 341,
+     "hp": 2.4,
+     "maxHp": 4,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "splitter",
+     "x": 709,
+     "y": 245,
+     "hp": 5.3,
+     "maxHp": 5.3,
+     "r": 32,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "turret",
+     "x": 567,
+     "y": 305,
+     "hp": 5.1,
+     "maxHp": 6.6,
+     "r": 30,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "splitter",
+     "x": 444,
+     "y": 394,
+     "hp": 5.3,
+     "maxHp": 5.3,
+     "r": 32,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "sniper",
+     "x": 984,
+     "y": 187,
+     "hp": 4,
+     "maxHp": 4,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "sniper",
+     "x": 593,
+     "y": 223,
+     "hp": 3.2,
+     "maxHp": 4,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "weaver",
+     "x": 714,
+     "y": 413,
+     "hp": 4,
+     "maxHp": 4,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "shooter",
+     "x": 1002,
+     "y": 307,
+     "hp": 3.2,
+     "maxHp": 4,
+     "r": 27,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [
+    {
+     "kind": "bomb",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 757,
+     "y": 450
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 740,
+     "y": 285,
+     "w": 74,
+     "h": 74,
+     "hp": 2
+    },
+    {
+     "kind": "crate",
+     "x": 310,
+     "y": 477,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    },
+    {
+     "kind": "spikes",
+     "x": 341,
+     "y": 193,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 829,
+     "y": 486,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 449,
+     "y": 347,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 3,
+   "hp": 4,
+   "maxHp": 6,
+   "rings": 13,
+   "keys": 11,
+   "bombs": 10,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 300,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 60,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "GEAR SERPENT",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 888,
+    "y": 350
+   },
+   "current": {
+    "x": -1,
+    "y": 0
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,-1",
+     "v": "challenge",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-2",
+     "v": "devil",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-3,1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-3,-2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 955,
+    "y": 389
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "lava",
+     "x": 435,
+     "y": 309,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 1,
+   "floor": 3,
+   "hp": 3,
+   "maxHp": 6,
+   "rings": 10,
+   "keys": 12,
+   "bombs": 10,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 320,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 61,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "VOID WARDEN",
+   "bossPattern": "wall",
+   "chao": {
+    "x": 797,
+    "y": 433
+   },
+   "current": {
+    "x": -3,
+    "y": -2
+   },
+   "roomType": "boss",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "arcade",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,-1",
+     "v": "challenge",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-2",
+     "v": "devil",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-3,1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-3,-2",
+     "v": "boss",
+     "visited": true,
+     "cleared": true
+    }
+   ],
+   "player": {
+    "x": 783,
+    "y": 363
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 702,
+     "y": 423
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 632,
+     "y": 423
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 597,
+     "y": 375
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 632,
+     "y": 327
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 702,
+     "y": 327
+    },
+    {
+     "kind": "item",
+     "itemID": "crit",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 667,
+     "y": 495
+    },
+    {
+     "kind": "heart",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 537,
+     "y": 375
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "spring",
+     "x": 460,
+     "y": 387,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": {
+    "x": 667,
+    "y": 375
+   },
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 4,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 39,
+   "keys": 13,
+   "bombs": 6,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 340,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 99,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "VOID WARDEN",
+   "bossPattern": "wall",
+   "chao": {
+    "x": 1054,
+    "y": 406
+   },
+   "current": {
+    "x": -3,
+    "y": 0
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-3,-1",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-3",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-2",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 999,
+    "y": 456
+   },
+   "enemies": [
+    {
+     "kind": "sniper",
+     "x": 545,
+     "y": 456,
+     "hp": 2.1,
+     "maxHp": 4.4,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "shooter",
+     "x": 501,
+     "y": 313,
+     "hp": 4.4,
+     "maxHp": 4.4,
+     "r": 27,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [
+    {
+     "kind": "item",
+     "itemID": "chain",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 1024,
+     "y": 533
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 591,
+     "y": 429
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "rock",
+     "x": 459,
+     "y": 210,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 4,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 51,
+   "keys": 14,
+   "bombs": 6,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 360,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 8,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "CLOCKWORK HYDRA",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 594,
+    "y": 229
+   },
+   "current": {
+    "x": -3,
+    "y": -2
+   },
+   "roomType": "boss",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,-1",
+     "v": "challenge",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-3",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-2",
+     "v": "boss",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-2,-2",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 670,
+    "y": 228
+   },
+   "enemies": [
+    {
+     "kind": "boss",
+     "x": 952,
+     "y": 413,
+     "hp": 9.4,
+     "maxHp": 60,
+     "r": 72,
+     "elite": false,
+     "name": "CLOCKWORK HYDRA",
+     "pattern": "charge",
+     "state": 1,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "chaser",
+     "x": 933,
+     "y": 513,
+     "hp": 0.8,
+     "maxHp": 4.4,
+     "r": 28,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 901,
+     "y": 509
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 486,
+     "y": 474,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    },
+    {
+     "kind": "spring",
+     "x": 384,
+     "y": 258,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 5,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 70,
+   "keys": 15,
+   "bombs": 5,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 380,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 13,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "CLOCKWORK HYDRA",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 1135,
+    "y": 628
+   },
+   "current": {
+    "x": 0,
+    "y": 1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,3",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,3",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,4",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-1",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,4",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,5",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,6",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 1094,
+    "y": 575
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "key",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 1148,
+     "y": 613
+    },
+    {
+     "kind": "heart",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 1095,
+     "y": 532
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 737,
+     "y": 375
+    },
+    {
+     "kind": "key",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 667,
+     "y": 375
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "rock",
+     "x": 763,
+     "y": 385,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "crate",
+     "x": 488,
+     "y": 262,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 906,
+     "y": 467,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 304,
+     "y": 228,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 380,
+     "y": 452,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 5,
+   "hp": 8,
+   "maxHp": 8,
+   "rings": 24,
+   "keys": 19,
+   "bombs": 8,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 400,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 0,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "CLOCKWORK HYDRA",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 577,
+    "y": 431
+   },
+   "current": {
+    "x": -1,
+    "y": -1
+   },
+   "roomType": "shop",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,1",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,3",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,3",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,4",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,4",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,5",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,6",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 560,
+    "y": 506
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "shopHeart",
+     "price": 5,
+     "hpCost": 0,
+     "choice": false,
+     "x": 447,
+     "y": 245
+    },
+    {
+     "kind": "shopReroll",
+     "price": 5,
+     "hpCost": 0,
+     "choice": false,
+     "x": 667,
+     "y": 545
+    }
+   ],
+   "obstacles": [],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 5,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 48,
+   "keys": 21,
+   "bombs": 8,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 420,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 74,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "CLOCKWORK HYDRA",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 1074,
+    "y": 326
+   },
+   "current": {
+    "x": -1,
+    "y": 3
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,1",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "0,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,4",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,4",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,5",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,6",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 1139,
+    "y": 291
+   },
+   "enemies": [
+    {
+     "kind": "phantom",
+     "x": 454,
+     "y": 327,
+     "hp": 5.7,
+     "maxHp": 5.7,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "dasher",
+     "x": 397,
+     "y": 543,
+     "hp": 9.4,
+     "maxHp": 9.4,
+     "r": 33,
+     "elite": true,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "dasher",
+     "x": 443,
+     "y": 195,
+     "hp": 4.1,
+     "maxHp": 4.1,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "chaser",
+     "x": 875,
+     "y": 383,
+     "hp": 1.4,
+     "maxHp": 4.9,
+     "r": 28,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "triad",
+     "x": 505,
+     "y": 220,
+     "hp": 8.2,
+     "maxHp": 8.2,
+     "r": 30,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "shooter",
+     "x": 702,
+     "y": 390,
+     "hp": 9.5,
+     "maxHp": 11.3,
+     "r": 35,
+     "elite": true,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "chaser",
+     "x": 779,
+     "y": 253,
+     "hp": 3.1,
+     "maxHp": 4.9,
+     "r": 28,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "phantom",
+     "x": 405,
+     "y": 433,
+     "hp": 5.7,
+     "maxHp": 5.7,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "splitter",
+     "x": 352,
+     "y": 409,
+     "hp": 6.6,
+     "maxHp": 6.6,
+     "r": 32,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 812,
+     "y": 511,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    },
+    {
+     "kind": "rock",
+     "x": 484,
+     "y": 287,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "crate",
+     "x": 836,
+     "y": 212,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 509,
+     "y": 455,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 231,
+     "y": 509,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 319,
+     "y": 220,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    },
+    {
+     "kind": "barrel",
+     "x": 962,
+     "y": 519,
+     "w": 64,
+     "h": 64,
+     "hp": 1
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 5,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 76,
+   "keys": 22,
+   "bombs": 9,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 440,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 16,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "CLOCKWORK HYDRA",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 770,
+    "y": 387
+   },
+   "current": {
+    "x": 0,
+    "y": 1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,1",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,4",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,4",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,5",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,6",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 699,
+    "y": 355
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "rock",
+     "x": 763,
+     "y": 385,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "crate",
+     "x": 488,
+     "y": 262,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 906,
+     "y": 467,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 304,
+     "y": 228,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 380,
+     "y": 452,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 5,
+   "hp": 5,
+   "maxHp": 6,
+   "rings": 86,
+   "keys": 24,
+   "bombs": 9,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 460,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 44,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "RAZOR LANTERN",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 734,
+    "y": 130
+   },
+   "current": {
+    "x": -2,
+    "y": 6
+   },
+   "roomType": "boss",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,1",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,4",
+     "v": "arcade",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,-1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,4",
+     "v": "devil",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-2,5",
+     "v": "challenge",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,6",
+     "v": "boss",
+     "visited": true,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 756,
+    "y": 202
+   },
+   "enemies": [
+    {
+     "kind": "boss",
+     "x": 721,
+     "y": 472,
+     "hp": 12.7,
+     "maxHp": 66,
+     "r": 72,
+     "elite": false,
+     "name": "RAZOR LANTERN",
+     "pattern": "spiral",
+     "state": 0,
+     "slowed": true,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "chaser",
+     "x": 839,
+     "y": 460,
+     "hp": 2.4,
+     "maxHp": 4.9,
+     "r": 28,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "rock",
+     "x": 709,
+     "y": 334,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 378,
+     "y": 200,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 6,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 115,
+   "keys": 27,
+   "bombs": 10,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 480,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 7,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "RAZOR LANTERN",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 1086,
+    "y": 440
+   },
+   "current": {
+    "x": -2,
+    "y": 2
+   },
+   "roomType": "arcade",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,1",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "arcade",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-4,2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-3",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,3",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-3",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 1123,
+    "y": 383
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "arcadeSlot",
+     "price": 5,
+     "hpCost": 0,
+     "choice": false,
+     "x": 667,
+     "y": 415
+    }
+   ],
+   "obstacles": [],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 6,
+   "hp": 6,
+   "maxHp": 6,
+   "rings": 123,
+   "keys": 29,
+   "bombs": 11,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 500,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 20,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "RAZOR LANTERN",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 293,
+    "y": 186
+   },
+   "current": {
+    "x": 1,
+    "y": -1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,1",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "arcade",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-4,2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,-3",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,3",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "0,-3",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 227,
+    "y": 188
+   },
+   "enemies": [
+    {
+     "kind": "sniper",
+     "x": 804,
+     "y": 308,
+     "hp": 5.4,
+     "maxHp": 5.4,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 1,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "sniper",
+     "x": 996,
+     "y": 497,
+     "hp": 5.4,
+     "maxHp": 5.4,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 1,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "weaver",
+     "x": 551,
+     "y": 271,
+     "hp": 1.9,
+     "maxHp": 5.4,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "shooter",
+     "x": 550,
+     "y": 489,
+     "hp": 5.4,
+     "maxHp": 5.4,
+     "r": 27,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "shooter",
+     "x": 975,
+     "y": 317,
+     "hp": 5.4,
+     "maxHp": 5.4,
+     "r": 27,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "healer",
+     "x": 582,
+     "y": 388,
+     "hp": 0.9,
+     "maxHp": 7.2,
+     "r": 27,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "weaver",
+     "x": 988,
+     "y": 260,
+     "hp": 5.4,
+     "maxHp": 5.4,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "mini",
+     "x": 539,
+     "y": 226,
+     "hp": 0.9,
+     "maxHp": 2.7,
+     "r": 19,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [
+    {
+     "kind": "bomb",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 552,
+     "y": 187
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 895,
+     "y": 189,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "barrel",
+     "x": 460,
+     "y": 424,
+     "w": 74,
+     "h": 74,
+     "hp": 1
+    },
+    {
+     "kind": "spikes",
+     "x": 365,
+     "y": 230,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 751,
+     "y": 448,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 891,
+     "y": 509,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "barrel",
+     "x": 298,
+     "y": 514,
+     "w": 64,
+     "h": 64,
+     "hp": 1
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 6,
+   "hp": 4,
+   "maxHp": 4,
+   "rings": 65,
+   "keys": 31,
+   "bombs": 13,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 520,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 100,
+   "specialMax": 100,
+   "specialReady": true,
+   "wave": 0,
+   "bossName": "RAZOR LANTERN",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 125,
+    "y": 341
+   },
+   "current": {
+    "x": 2,
+    "y": 0
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "arcade",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-4,2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-3",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,3",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "0,-3",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 168,
+    "y": 393
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 267,
+     "y": 476,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "crate",
+     "x": 530,
+     "y": 232,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    },
+    {
+     "kind": "spikes",
+     "x": 807,
+     "y": 170,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 965,
+     "y": 448,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 2,
+   "floor": 6,
+   "hp": 4,
+   "maxHp": 4,
+   "rings": 77,
+   "keys": 33,
+   "bombs": 13,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 540,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 99,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "RAZOR LANTERN",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 657,
+    "y": 262
+   },
+   "current": {
+    "x": -1,
+    "y": 1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "arcade",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-4,2",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,3",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "0,-3",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 667,
+    "y": 197
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 895,
+     "y": 189,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "barrel",
+     "x": 460,
+     "y": 424,
+     "w": 74,
+     "h": 74,
+     "hp": 1
+    },
+    {
+     "kind": "spikes",
+     "x": 365,
+     "y": 230,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 751,
+     "y": 448,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 891,
+     "y": 509,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "barrel",
+     "x": 302,
+     "y": 481,
+     "w": 64,
+     "h": 64,
+     "hp": 1
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 7,
+   "hp": 4,
+   "maxHp": 4,
+   "rings": 89,
+   "keys": 34,
+   "bombs": 19,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 560,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 72,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "THE GEAR SAINT",
+   "bossPattern": "wall",
+   "chao": {
+    "x": 757,
+    "y": 536
+   },
+   "current": {
+    "x": -1,
+    "y": 0
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,0",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-1",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,3",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,4",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 701,
+    "y": 572
+   },
+   "enemies": [
+    {
+     "kind": "warden",
+     "x": 495,
+     "y": 352,
+     "hp": 7.2,
+     "maxHp": 21.6,
+     "r": 42,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": true,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [
+    {
+     "kind": "bomb",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 904,
+     "y": 158
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "rock",
+     "x": 755,
+     "y": 347,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "crate",
+     "x": 529,
+     "y": 300,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 520,
+     "y": 512,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 364,
+     "y": 471,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 348,
+     "y": 167,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 7,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 20,
+   "keys": 37,
+   "bombs": 22,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 580,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 32,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "THE GEAR SAINT",
+   "bossPattern": "wall",
+   "chao": {
+    "x": 340,
+    "y": 330
+   },
+   "current": {
+    "x": -1,
+    "y": 3
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,0",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,-2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-1",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,4",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 405,
+    "y": 358
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "bomb",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 316,
+     "y": 592
+    },
+    {
+     "kind": "key",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 338,
+     "y": 470
+    },
+    {
+     "kind": "key",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 351,
+     "y": 500
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 737,
+     "y": 375
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 949,
+     "y": 443,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    },
+    {
+     "kind": "rock",
+     "x": 757,
+     "y": 386,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 824,
+     "y": 519,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 7,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 44,
+   "keys": 42,
+   "bombs": 23,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 600,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 6,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "THE GEAR SAINT",
+   "bossPattern": "wall",
+   "chao": {
+    "x": 677,
+    "y": 652
+   },
+   "current": {
+    "x": 0,
+    "y": -1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-1",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,4",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 651,
+    "y": 591
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 396,
+     "y": 453,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    },
+    {
+     "kind": "rock",
+     "x": 254,
+     "y": 516,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 7,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 63,
+   "keys": 45,
+   "bombs": 26,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 620,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 79,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "THE GEAR SAINT",
+   "bossPattern": "wall",
+   "chao": {
+    "x": 419,
+    "y": 371
+   },
+   "current": {
+    "x": -2,
+    "y": -1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,-2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-1",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,4",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 379,
+    "y": 433
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "heart",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 449,
+     "y": 441
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 515,
+     "y": 315,
+     "w": 74,
+     "h": 74,
+     "hp": 2
+    },
+    {
+     "kind": "spikes",
+     "x": 516,
+     "y": 437,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 223,
+     "y": 200,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 7,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 85,
+   "keys": 47,
+   "bombs": 28,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 640,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 88,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "THE GEAR SAINT",
+   "bossPattern": "wall",
+   "chao": {
+    "x": 503,
+    "y": 423
+   },
+   "current": {
+    "x": 2,
+    "y": 0
+   },
+   "roomType": "arcade",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,1",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "arcade",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,-2",
+     "v": "challenge",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,-2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,-1",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "-1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,4",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 568,
+    "y": 409
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "arcadeSlot",
+     "price": 5,
+     "hpCost": 0,
+     "choice": false,
+     "x": 667,
+     "y": 415
+    }
+   ],
+   "obstacles": [],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 8,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 100,
+   "keys": 47,
+   "bombs": 31,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 660,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 12,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "NULL SERAPH",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 1192,
+    "y": 439
+   },
+   "current": {
+    "x": 0,
+    "y": -1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,-1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,0",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,-1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,0",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,-2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,-3",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,-4",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 1142,
+    "y": 393
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "heart",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 1031,
+     "y": 409
+    },
+    {
+     "kind": "heart",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 1026,
+     "y": 410
+    },
+    {
+     "kind": "heart",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 1085,
+     "y": 400
+    },
+    {
+     "kind": "heart",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 1086,
+     "y": 400
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 815,
+     "y": 168,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 297,
+     "y": 222,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 8,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 137,
+   "keys": 51,
+   "bombs": 36,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 680,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 28,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "NULL SERAPH",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 1028,
+    "y": 121
+   },
+   "current": {
+    "x": 0,
+    "y": 1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,-1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-1,0",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,-2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,-3",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,-4",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 1024,
+    "y": 190
+   },
+   "enemies": [
+    {
+     "kind": "tank",
+     "x": 429,
+     "y": 464,
+     "hp": 25.4,
+     "maxHp": 25.4,
+     "r": 44,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "bomber",
+     "x": 524,
+     "y": 351,
+     "hp": 4.2,
+     "maxHp": 4.2,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "tank",
+     "x": 360,
+     "y": 207,
+     "hp": 25.4,
+     "maxHp": 25.4,
+     "r": 44,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "weaver",
+     "x": 587,
+     "y": 536,
+     "hp": 2.6,
+     "maxHp": 6.4,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "chaser",
+     "x": 484,
+     "y": 224,
+     "hp": 6.4,
+     "maxHp": 6.4,
+     "r": 28,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "chaser",
+     "x": 394,
+     "y": 527,
+     "hp": 6.4,
+     "maxHp": 6.4,
+     "r": 28,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    },
+    {
+     "kind": "dasher",
+     "x": 632,
+     "y": 308,
+     "hp": 5.3,
+     "maxHp": 5.3,
+     "r": 26,
+     "elite": false,
+     "name": null,
+     "pattern": null,
+     "state": 0,
+     "slowed": false,
+     "burning": false,
+     "phased": false
+    }
+   ],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 265,
+     "y": 243,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "crate",
+     "x": 430,
+     "y": 245,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 8,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 170,
+   "keys": 54,
+   "bombs": 46,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 700,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 12,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "NULL SERAPH",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 704,
+    "y": 408
+   },
+   "current": {
+    "x": -3,
+    "y": 1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,-1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,-2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,-3",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,-4",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 765,
+    "y": 362
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 259,
+     "y": 240,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 955,
+     "y": 180,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 408,
+     "y": 154,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 510,
+     "y": 469,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 8,
+   "hp": 1,
+   "maxHp": 2,
+   "rings": 170,
+   "keys": 54,
+   "bombs": 46,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 720,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 27,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "NULL SERAPH",
+   "bossPattern": "charge",
+   "chao": {
+    "x": 693,
+    "y": 398
+   },
+   "current": {
+    "x": 2,
+    "y": -1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,-1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,-1",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,0",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-2,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,-2",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "-3,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,-3",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "-3,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,-4",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 628,
+    "y": 386
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 405,
+     "y": 463,
+     "w": 74,
+     "h": 74,
+     "hp": 3
+    },
+    {
+     "kind": "lava",
+     "x": 478,
+     "y": 286,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 782,
+     "y": 502,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 9,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 138,
+   "keys": 58,
+   "bombs": 51,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 740,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 68,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "SHADOW HEDGEHOG",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 306,
+    "y": 310
+   },
+   "current": {
+    "x": 1,
+    "y": 1
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,3",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,4",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,3",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,4",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,4",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "4,4",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "4,3",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "4,5",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "5,4",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "4,6",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,5",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,5",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 336,
+    "y": 373
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "heart",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 424,
+     "y": 367
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "spikes",
+     "x": 397,
+     "y": 465,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 795,
+     "y": 443,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 423,
+     "y": 161,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 286,
+     "y": 515,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 9,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 173,
+   "keys": 60,
+   "bombs": 59,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 760,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 0,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "SHADOW HEDGEHOG",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 430,
+    "y": 409
+   },
+   "current": {
+    "x": 2,
+    "y": 4
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,3",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,4",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "4,4",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "4,3",
+     "v": "shop",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "4,5",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "5,4",
+     "v": "treasure",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "4,6",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,5",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,5",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 461,
+    "y": 343
+   },
+   "enemies": [],
+   "pickups": [
+    {
+     "kind": "key",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 561,
+     "y": 312
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 935,
+     "y": 305
+    },
+    {
+     "kind": "key",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 970,
+     "y": 466
+    },
+    {
+     "kind": "ring",
+     "price": 0,
+     "hpCost": 0,
+     "choice": false,
+     "x": 737,
+     "y": 375
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "spikes",
+     "x": 466,
+     "y": 497,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 240,
+     "y": 156,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "spring",
+     "x": 982,
+     "y": 199,
+     "w": 64,
+     "h": 64,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 9,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 128,
+   "keys": 66,
+   "bombs": 61,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 780,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 100,
+   "specialMax": 100,
+   "specialReady": true,
+   "wave": 0,
+   "bossName": "SHADOW HEDGEHOG",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 306,
+    "y": 366
+   },
+   "current": {
+    "x": 3,
+    "y": 4
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,2",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,3",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,1",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "3,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "4,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "4,3",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "4,5",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "5,4",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "4,6",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,5",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,5",
+     "v": "normal",
+     "visited": false,
+     "cleared": false
+    }
+   ],
+   "player": {
+    "x": 231,
+    "y": 390
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 771,
+     "y": 280,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "crate",
+     "x": 252,
+     "y": 502,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 772,
+     "y": 511,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 9,
+   "hp": 1,
+   "maxHp": 2,
+   "rings": 146,
+   "keys": 67,
+   "bombs": 63,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 800,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 93,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "SHADOW HEDGEHOG",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 791,
+    "y": 223
+   },
+   "current": {
+    "x": 1,
+    "y": 4
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,3",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "4,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "4,3",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "4,5",
+     "v": "challenge",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "5,4",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "4,6",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,5",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,5",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    }
+   ],
+   "player": {
+    "x": 859,
+    "y": 262
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 491,
+     "y": 401,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 1000,
+     "y": 177,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 805,
+     "y": 444,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "barrel",
+     "x": 329,
+     "y": 246,
+     "w": 64,
+     "h": 64,
+     "hp": 1
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  },
+  {
+   "chapter": 3,
+   "floor": 9,
+   "hp": 2,
+   "maxHp": 2,
+   "rings": 158,
+   "keys": 69,
+   "bombs": 65,
+   "items": [
+    "homing",
+    "keyring",
+    "chain",
+    "chao",
+    "rapid",
+    "shield",
+    "sniper",
+    "speed",
+    "bounce",
+    "speed",
+    "bombbag",
+    "greed",
+    "supercharge",
+    "bounce",
+    "chain",
+    "magnet",
+    "keyring",
+    "rapid",
+    "heart",
+    "glass",
+    "frost",
+    "luck",
+    "dash",
+    "chao",
+    "armor",
+    "rapid",
+    "vamp",
+    "glass",
+    "bombbag",
+    "crit",
+    "shield",
+    "crit",
+    "glass",
+    "homing",
+    "luck",
+    "crit",
+    "chao",
+    "twin",
+    "crit",
+    "pierce",
+    "speed",
+    "echo",
+    "twin",
+    "dash",
+    "keyring",
+    "boots",
+    "power",
+    "glass",
+    "bounce"
+   ],
+   "mode": "playing",
+   "time": 820,
+   "seed": 1000,
+   "character": "sonic",
+   "difficulty": "normal",
+   "daily": false,
+   "specialMeter": 98,
+   "specialMax": 100,
+   "specialReady": false,
+   "wave": 0,
+   "bossName": "SHADOW HEDGEHOG",
+   "bossPattern": "spiral",
+   "chao": {
+    "x": 706,
+    "y": 219
+   },
+   "current": {
+    "x": 1,
+    "y": 4
+   },
+   "roomType": "normal",
+   "rooms": [
+    {
+     "k": "0,0",
+     "v": "start",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,0",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "0,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,3",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "1,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,2",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,2",
+     "v": "devil",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "0,3",
+     "v": "arcade",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "2,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,1",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "3,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "4,4",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "4,3",
+     "v": "shop",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "4,5",
+     "v": "challenge",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "5,4",
+     "v": "treasure",
+     "visited": true,
+     "cleared": false
+    },
+    {
+     "k": "4,6",
+     "v": "boss",
+     "visited": false,
+     "cleared": false
+    },
+    {
+     "k": "1,5",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    },
+    {
+     "k": "2,5",
+     "v": "normal",
+     "visited": true,
+     "cleared": true
+    }
+   ],
+   "player": {
+    "x": 688,
+    "y": 145
+   },
+   "enemies": [],
+   "pickups": [],
+   "obstacles": [
+    {
+     "kind": "crate",
+     "x": 491,
+     "y": 401,
+     "w": 74,
+     "h": 74,
+     "hp": 9999
+    },
+    {
+     "kind": "spikes",
+     "x": 814,
+     "y": 453,
+     "w": 92,
+     "h": 92,
+     "hp": 9999
+    },
+    {
+     "kind": "lava",
+     "x": 738,
+     "y": 182,
+     "w": 110,
+     "h": 110,
+     "hp": 9999
+    },
+    {
+     "kind": "barrel",
+     "x": 329,
+     "y": 246,
+     "w": 64,
+     "h": 64,
+     "hp": 1
+    }
+   ],
+   "portal": null,
+   "stats": {
+    "kills": 917,
+    "damageTaken": 16,
+    "roomsCleared": 94,
+    "shots": 1829,
+    "hits": 1250,
+    "deaths": 0,
+    "itemsTaken": 49,
+    "crits": 214,
+    "chainHits": 946,
+    "specialsUsed": 47,
+    "elitesKilled": 47,
+    "gambles": 8,
+    "devilDeals": 4,
+    "rerolls": 6,
+    "barrelsBlown": 42
+   }
+  }
+ ]
+}
