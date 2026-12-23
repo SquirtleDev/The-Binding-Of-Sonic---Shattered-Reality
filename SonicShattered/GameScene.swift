@@ -76,7 +76,7 @@ final class GameScene: SKScene {
 
     // MARK: helpers
     func label(_ text: String, size: CGFloat, color: SKColor = .white, bold: Bool = true) -> SKLabelNode {
-        let l = SKLabelNode(fontNamed: bold ? "AvenirNext-Bold" : "AvenirNext-Regular")
+        let l = SKLabelNode(fontNamed: bold ? "Menlo-Bold" : "Menlo-Regular")
         l.text = text; l.fontSize = size; l.fontColor = color
         l.verticalAlignmentMode = .center; l.horizontalAlignmentMode = .center
         return l
@@ -107,31 +107,9 @@ final class GameScene: SKScene {
 
     func buildPlayer() {
         player = SKNode(); player.zPosition = 20
-        // Original placeholder hedgehog: blue body, spike triangles, tan muzzle, red shoes.
-        for i in 0..<5 {
-            let a = CGFloat.pi * (0.55 + 0.22 * CGFloat(i))
-            let path = CGMutablePath()
-            path.move(to: CGPoint(x: cos(a) * 14, y: sin(a) * 14))
-            path.addLine(to: CGPoint(x: cos(a) * 40, y: sin(a) * 40))
-            path.addLine(to: CGPoint(x: cos(a + 0.35) * 16, y: sin(a + 0.35) * 16))
-            path.closeSubpath()
-            let spike = SKShapeNode(path: path)
-            spike.fillColor = SKColor(red: 0.05, green: 0.30, blue: 0.95, alpha: 1); spike.strokeColor = .clear
-            player.addChild(spike)
-        }
-        player.addChild(circle(24, SKColor(red: 0.08, green: 0.38, blue: 1.0, alpha: 1)))
-        let muzzle = SKShapeNode(ellipseOf: CGSize(width: 30, height: 20))
-        muzzle.fillColor = SKColor(red: 0.98, green: 0.80, blue: 0.58, alpha: 1); muzzle.strokeColor = .clear
-        muzzle.position = CGPoint(x: 8, y: -8); player.addChild(muzzle)
-        for dx: CGFloat in [-7, 7] {
-            let eye = circle(4.5, .white); eye.position = CGPoint(x: dx + 4, y: 7); player.addChild(eye)
-            let pupil = circle(2.2, .black); pupil.position = CGPoint(x: dx + 5, y: 7); player.addChild(pupil)
-        }
-        for dx: CGFloat in [-14, 14] {
-            let shoe = SKShapeNode(ellipseOf: CGSize(width: 28, height: 13))
-            shoe.fillColor = .red; shoe.strokeColor = .white; shoe.lineWidth = 2
-            shoe.position = CGPoint(x: dx, y: -27); player.addChild(shoe)
-        }
+        let sprite = PixelArt.sprite(PixelArt.player(frame: 0), size: CGSize(width: 84, height: 76))
+        sprite.name = "sprite"
+        player.addChild(sprite)
         player.position = CGPoint(x: W / 2, y: H / 2)
     }
 
@@ -306,6 +284,15 @@ final class GameScene: SKScene {
             }
             tx += tile; col += 1
         }
+        var speckle = RNG(seed: roomSeed(pos) ^ 0xABCDEF)
+        for _ in 0..<90 {
+            let side = CGFloat(speckle.range(5, 11))
+            let dot = box(CGSize(width: side, height: side), pal.accent.withAlphaComponent(0.30), radius: 0)
+            dot.strokeColor = .clear
+            dot.position = CGPoint(x: CGFloat(speckle.range(Int(roomRect.minX) + 16, Int(roomRect.maxX) - 16)),
+                                   y: CGFloat(speckle.range(Int(roomRect.minY) + 16, Int(roomRect.maxY) - 16)))
+            world.addChild(dot)
+        }
         drawWallsAndDoors(pal.wall)
         var rng = RNG(seed: roomSeed(pos))
         let type = rooms[pos] ?? .normal
@@ -384,9 +371,8 @@ final class GameScene: SKScene {
     }
     func addObstacle(at p: CGPoint, destructible: Bool, pal: (floor: SKColor, tile: SKColor, wall: SKColor, accent: SKColor)) {
         let size = CGSize(width: 74, height: 74)
-        let n = box(size, destructible ? SKColor(red: 0.55, green: 0.38, blue: 0.20, alpha: 1) : pal.wall, radius: 10)
+        let n = PixelArt.sprite(PixelArt.crate(destructible: destructible), size: size)
         n.position = p; world.addChild(n)
-        if destructible { let l = label("✕", size: 34, color: SKColor.black.withAlphaComponent(0.5)); n.addChild(l) }
         obstacles.append(Obstacle(rect: CGRect(x: p.x - 37, y: p.y - 37, width: 74, height: 74), node: n, hp: destructible ? 3 : 9999))
     }
     func pickEnemyKind(_ rng: inout RNG) -> String {
@@ -408,18 +394,15 @@ final class GameScene: SKScene {
     }
     func makeEnemyNode(kind: String, radius: CGFloat) -> SKNode {
         let n = SKNode(); n.zPosition = 15
-        let colors: [String: SKColor] = ["chaser": .red, "shooter": .purple, "dasher": .orange, "tank": .darkGray, "splitter": .green, "orbiter": .cyan, "mini": .green, "boss": SKColor(red: 0.45, green: 0.05, blue: 0.55, alpha: 1)]
-        let body = circle(radius, colors[kind] ?? .red); body.strokeColor = .white; body.lineWidth = 3; n.addChild(body)
-        for dx: CGFloat in [-radius * 0.35, radius * 0.35] {
-            let eye = circle(radius * 0.16, .yellow); eye.position = CGPoint(x: dx, y: radius * 0.25); n.addChild(eye)
-        }
-        let mouth = box(CGSize(width: radius * 0.9, height: 6), .black, radius: 3); mouth.position = CGPoint(x: 0, y: -radius * 0.3); n.addChild(mouth)
-        if kind == "boss" {
-            for i in 0..<7 {
-                let a = CGFloat.pi * CGFloat(i) / 6
-                let spike = circle(12, .magenta); spike.position = CGPoint(x: cos(a) * radius, y: sin(a) * radius); n.addChild(spike)
-            }
-        }
+        let tex = kind == "boss" ? PixelArt.boss(frame: 0) : PixelArt.enemy(kind: kind, frame: 0)
+        let sprite = PixelArt.sprite(tex, size: CGSize(width: radius * 2.5, height: radius * 2.5))
+        sprite.name = "sprite"
+        n.addChild(sprite)
+        // pixel HP bar
+        let barBG = box(CGSize(width: radius * 1.8, height: 8), SKColor.black.withAlphaComponent(0.65), radius: 2)
+        barBG.position = CGPoint(x: 0, y: radius + 16); barBG.strokeColor = .clear; n.addChild(barBG)
+        let bar = box(CGSize(width: radius * 1.8, height: 8), .green, radius: 2)
+        bar.name = "hpbar"; bar.position = CGPoint(x: 0, y: radius + 16); bar.strokeColor = .clear; n.addChild(bar)
         return n
     }
     func spawnEnemy(kind: String, rng: inout RNG, at pos: CGPoint? = nil) {
@@ -443,8 +426,8 @@ final class GameScene: SKScene {
         showBanner("💀 \(bossNames[chapter - 1])")
     }
     func spawnPortal() {
-        let ring = SKShapeNode(circleOfRadius: 52)
-        ring.strokeColor = .cyan; ring.lineWidth = 10; ring.fillColor = SKColor.cyan.withAlphaComponent(0.25)
+        let ring = PixelArt.sprite(PixelArt.ring(), size: CGSize(width: 150, height: 135))
+        ring.color = .cyan; ring.colorBlendFactor = 0.55
         ring.position = CGPoint(x: W / 2, y: H / 2); ring.zPosition = 12; ring.name = "portal"
         ring.run(SKAction.repeatForever(SKAction.rotate(byAngle: .pi * 2, duration: 2.5)))
         world.addChild(ring); portal = ring
@@ -454,17 +437,19 @@ final class GameScene: SKScene {
         let n = SKNode(); n.position = pos; n.zPosition = 14
         switch kind {
         case "ring":
-            let r = SKShapeNode(circleOfRadius: 15); r.strokeColor = .yellow; r.lineWidth = 7; r.fillColor = .clear; n.addChild(r)
+            n.addChild(PixelArt.sprite(PixelArt.ring(), size: CGSize(width: 40, height: 36)))
         case "heart", "shopHeart":
-            n.addChild(label("♥", size: 44, color: .red))
+            n.addChild(PixelArt.sprite(PixelArt.heart(), size: CGSize(width: 48, height: 36)))
         case "key", "shopKey":
-            n.addChild(label("🔑", size: 38))
+            n.addChild(PixelArt.sprite(PixelArt.key(), size: CGSize(width: 36, height: 44)))
         case "bomb", "shopBomb":
-            n.addChild(label("💣", size: 38))
+            n.addChild(PixelArt.sprite(PixelArt.bomb(), size: CGSize(width: 42, height: 42)))
         default:
             let def = allItems.first { $0.id == itemID }
             let pedestal = box(CGSize(width: 76, height: 26), SKColor.darkGray, radius: 8); pedestal.position = CGPoint(x: 0, y: -34); n.addChild(pedestal)
-            n.addChild(label(def?.symbol ?? "?", size: 52, color: .yellow))
+            let icon = PixelArt.sprite(PixelArt.itemIcon(itemID ?? "power"), size: CGSize(width: 58, height: 58))
+            icon.run(SKAction.repeatForever(SKAction.sequence([SKAction.scale(to: 1.15, duration: 0.45), SKAction.scale(to: 1.0, duration: 0.45)])))
+            n.addChild(icon)
             let name = label(def?.name ?? "", size: 21); name.position = CGPoint(x: 0, y: -68); n.addChild(name)
             let desc = label(def?.desc ?? "", size: 18, color: .cyan); desc.position = CGPoint(x: 0, y: -92); n.addChild(desc)
         }
@@ -487,6 +472,13 @@ final class GameScene: SKScene {
         shootCooldown -= dt; invuln -= dt; dashCooldown -= dt
         if shieldTimer > 0 { shieldTimer -= dt; if shieldTimer <= 0 { shieldReady = true } }
         player.alpha = invuln > 0 ? (Int(currentTime * 14) % 2 == 0 ? 0.35 : 1) : 1
+        if let sprite = player.childNode(withName: "sprite") as? SKSpriteNode {
+            let moving = touchMove.length > 0.12
+            let frame = moving ? (Int(currentTime * 10) % 2) : (Int(currentTime * 2) % 2)
+            sprite.texture = PixelArt.player(frame: frame)
+            sprite.position.y = moving ? (frame == 0 ? 2 : -2) : 0
+            if touchMove.x < -0.12 { sprite.xScale = -1 } else if touchMove.x > 0.12 { sprite.xScale = 1 }
+        }
 
         var move = touchMove
         if let pad = GCController.controllers().first?.extendedGamepad {
@@ -591,8 +583,8 @@ final class GameScene: SKScene {
             let a = baseAngle + offset
             let dir = CGPoint(x: cos(a), y: sin(a))
             let r: CGFloat = 13 + 4 * CGFloat(count("big"))
-            let n = SKShapeNode(circleOfRadius: r)
-            n.strokeColor = .yellow; n.lineWidth = 6; n.fillColor = SKColor.yellow.withAlphaComponent(0.25); n.zPosition = 18
+            let n = PixelArt.sprite(PixelArt.ring(), size: CGSize(width: r * 2.4, height: r * 2.2))
+            n.zPosition = 18
             n.position = player.position + dir * 34
             n.run(SKAction.repeatForever(SKAction.rotate(byAngle: .pi * 2, duration: 0.35)))
             world.addChild(n)
@@ -600,13 +592,24 @@ final class GameScene: SKScene {
         }
     }
     func enemyShoot(from pos: CGPoint, direction: CGPoint, speed: CGFloat = 300) {
-        let n = circle(11, .magenta); n.strokeColor = .white; n.lineWidth = 2; n.zPosition = 18; n.position = pos
+        let n = PixelArt.sprite(PixelArt.orb(), size: CGSize(width: 30, height: 26)); n.zPosition = 18; n.position = pos
+        n.run(SKAction.repeatForever(SKAction.rotate(byAngle: .pi * 2, duration: 0.5)))
         world.addChild(n)
         projectiles.append(Projectile(node: n, vel: direction.normalized * speed, friendly: false, damage: 1, pierce: false))
     }
     func updateEnemies(_ dt: Double) {
         for e in enemies {
             e.timer += dt; e.shootTimer -= dt
+            if let sprite = e.node.childNode(withName: "sprite") as? SKSpriteNode {
+                let frame = Int(e.timer * (e.kind == "boss" ? 3 : 6)) % 2
+                sprite.texture = e.kind == "boss" ? PixelArt.boss(frame: frame) : PixelArt.enemy(kind: e.kind, frame: frame)
+                if e.kind == "boss" { let pulse = 1 + 0.05 * sin(CGFloat(e.timer * 5)); sprite.setScale(pulse) }
+            }
+            if let bar = e.node.childNode(withName: "hpbar") as? SKShapeNode {
+                let frac = max(0, min(1, e.hp / e.maxHp))
+                bar.xScale = CGFloat(frac)
+                bar.fillColor = frac > 0.5 ? .green : (frac > 0.25 ? .yellow : .red)
+            }
             if e.flash > 0 { e.flash -= dt; e.node.alpha = 0.55 } else { e.node.alpha = 1 }
             let toPlayer = player.position - e.node.position
             let dist = max(1, toPlayer.length); let dir = toPlayer.normalized
@@ -807,7 +810,7 @@ final class GameScene: SKScene {
     }
     func spawnParticles(at pos: CGPoint, color: SKColor, count: Int) {
         for _ in 0..<count {
-            let n = circle(CGFloat.random(in: 3...7), color); n.position = pos; n.zPosition = 30; world.addChild(n)
+            let side = CGFloat.random(in: 6...13); let n = box(CGSize(width: side, height: side), color, radius: 0); n.strokeColor = .clear; n.position = pos; n.zPosition = 30; world.addChild(n)
             let a = CGFloat.random(in: 0...(2 * .pi))
             particles.append((n, CGPoint(x: cos(a), y: sin(a)) * CGFloat.random(in: 70...260), Double.random(in: 0.3...0.7)))
         }
