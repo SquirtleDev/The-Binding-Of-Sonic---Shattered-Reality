@@ -1,143 +1,35 @@
-
-name: Build Sonic Shattered Unsigned IPA
-
+name: Build Sonic Shattered IPA
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-
 permissions:
-  contents: read
-
+  contents: write
 jobs:
-  build-ios:
-    runs-on: macos-15
-
+  build:
+    runs-on: macos-26
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Install Godot 4.7.2
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate project
+        run: xcodegen generate
+      - name: Build unsigned app
         run: |
-          brew install --cask godot
-          godot --version
-
-      - name: Install matching iOS export templates
+          xcodebuild -project SonicShattered.xcodeproj -scheme SonicShattered -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+      - name: Package IPA
         run: |
-          VERSION="4.7.2"
-          TEMPLATE_URL="https://github.com/godotengine/godot/releases/download/${VERSION}-stable/Godot_v${VERSION}-stable_export_templates.tpz"
-
-          curl -fL "$TEMPLATE_URL" -o templates.tpz
-
-          TEMP_DIR="$RUNNER_TEMP/godot-templates"
-          DEST="$HOME/Library/Application Support/Godot/export_templates/${VERSION}.stable"
-
-          mkdir -p "$TEMP_DIR"
-          mkdir -p "$(dirname "$DEST")"
-
-          unzip -q templates.tpz -d "$TEMP_DIR"
-
-          if [ -d "$TEMP_DIR/templates" ]; then
-            mv "$TEMP_DIR/templates" "$DEST"
-          else
-            echo "Export templates folder was not found"
-            exit 1
-          fi
-
-      - name: Fix project file paths
-        run: |
-          sed -i '' 's#res://Scenes/Main.tscn#res://scenes/Main.tscn#g' project.godot
-          sed -i '' 's#res://Scripts/main.gd#res://scripts/main.gd#g' scenes/Main.tscn
-
-      - name: Create iOS export preset
-        run: |
-          cat > export_presets.cfg <<'EOF'
-          [preset.0]
-
-          name="iOS"
-          platform="iOS"
-          runnable=true
-          dedicated_server=false
-          custom_features=""
-          export_filter="all_resources"
-          include_filter=""
-          exclude_filter=""
-          export_path="build/ios"
-          patches=PackedStringArray()
-          encryption_include_filters=""
-          encryption_exclude_filters=""
-          seed=0
-          encrypt_pck=false
-          encrypt_directory=false
-          script_export_mode=2
-
-          [preset.0.options]
-
-          custom_template/debug=""
-          custom_template/release=""
-          architectures/arm64=true
-          application/app_store_team_id=""
-          application/bundle_identifier="com.squirtle.sonicshattered"
-          application/export_method_debug=0
-          application/export_method_release=0
-          application/export_project_only=true
-          application/min_ios_version="14.0"
-          EOF
-
-      - name: Import and validate Godot project
-        run: |
-          godot --headless --editor --path . --quit
-
-      - name: Export Xcode project
-        run: |
-          mkdir -p build
-          godot --headless --path . --export-release "iOS" build/ios
-
-      - name: Build unsigned iOS application
-        run: |
-          PROJECT=$(find build/ios -name "*.xcodeproj" -print -quit)
-
-          if [ -z "$PROJECT" ]; then
-            echo "Xcode project was not generated"
-            find build -maxdepth 4 -type f
-            exit 1
-          fi
-
-          SCHEME=$(xcodebuild -list -json -project "$PROJECT" | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d["project"]["schemes"][0])')
-
-          xcodebuild \
-            -project "$PROJECT" \
-            -scheme "$SCHEME" \
-            -configuration Release \
-            -sdk iphoneos \
-            -derivedDataPath build/derived \
-            CODE_SIGNING_ALLOWED=NO \
-            CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGN_IDENTITY="" \
-            PRODUCT_BUNDLE_IDENTIFIER=com.squirtle.sonicshattered \
-            build
-
-      - name: Package unsigned IPA
-        run: |
-          APP=$(find build/derived/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" -print -quit)
-
-          if [ -z "$APP" ]; then
-            echo "Compiled iOS app was not found"
-            exit 1
-          fi
-
-          mkdir -p build/package/Payload
-          cp -R "$APP" build/package/Payload/
-
-          cd build/package
-          zip -qry ../SonicShattered-unsigned.ipa Payload
-
-          test -s ../SonicShattered-unsigned.ipa
-
-      - name: Upload unsigned IPA
-        uses: actions/upload-artifact@v4
+          APP=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" -print -quit)
+          test -n "$APP"
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry SonicShattered-unsigned.ipa Payload
+          ls -lh SonicShattered-unsigned.ipa
+      - uses: actions/upload-artifact@v4
         with:
           name: SonicShattered-unsigned-IPA
-          path: build/SonicShattered-unsigned.ipa
-          if-no-files-found: error
+          path: SonicShattered-unsigned.ipa
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="build-${{ github.run_number }}"
+          gh release create "$TAG" SonicShattered-unsigned.ipa --title "Sonic Shattered Reality $TAG" --notes "Unsigned IPA. Sign with your own method before installing." || gh release upload "$TAG" SonicShattered-unsigned.ipa --clobber
