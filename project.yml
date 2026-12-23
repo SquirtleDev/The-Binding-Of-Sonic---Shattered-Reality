@@ -1,0 +1,35 @@
+name: SonicShattered
+options:
+  bundleIdPrefix: com.squirtle
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  SonicShattered:
+    type: application
+    platform: iOS
+    sources:
+      - SonicShattered
+    info:
+      path: SonicShattered/Info.plist
+      properties:
+        CFBundleDisplayName: Sonic Shattered
+        CFBundleExecutable: $(EXECUTABLE_NAME)
+        CFBundleIdentifier: $(PRODUCT_BUNDLE_IDENTIFIER)
+        CFBundleInfoDictionaryVersion: "6.0"
+        CFBundleName: $(PRODUCT_NAME)
+        CFBundlePackageType: APPL
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        LSRequiresIPhoneOS: true
+        UILaunchStoryboardName: ""
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIStatusBarHidden: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.squirtle.sonicshattered
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
