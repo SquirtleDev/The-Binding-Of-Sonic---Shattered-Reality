@@ -2,7 +2,7 @@
 
 A full playable Sonic-themed, Binding-of-Isaac-style story roguelike for iOS.
 
-**Migrated off Godot.** The game is now native Swift + SpriteKit (Apple frameworks only — no game-engine license, no third-party dependencies, no copyrighted assets; all art is original placeholder shapes drawn in code).
+**Migrated off Godot.** The game is now native Swift + SpriteKit (Apple frameworks only — no game-engine license, no third-party dependencies, no copyrighted assets; all art is original Sega Genesis-style 16-bit pixel sprites drawn in code).
 
 ## The game
 
@@ -17,7 +17,7 @@ A full playable Sonic-themed, Binding-of-Isaac-style story roguelike for iOS.
 
 ## Build
 
-GitHub Actions (`.github/workflows/build.yml`) builds an **unsigned IPA** on `macos-26` with XcodeGen and publishes it as a `build-N` release. Sign it with your own method before installing.
+GitHub Actions (`.github/workflows/build.yml`) builds an **unsigned IPA** on `macos-15` with XcodeGen and publishes it as a `build-N` release. Sign it with your own method before installing.
 
 - Bundle ID: `com.squirtle.sonicshattered`
 - Landscape, iOS 15+
