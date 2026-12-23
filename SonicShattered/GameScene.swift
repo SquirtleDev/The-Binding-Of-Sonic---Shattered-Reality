@@ -16,6 +16,7 @@ final class Enemy {
 final class Projectile {
     var node: SKNode; var vel: CGPoint; var friendly: Bool; var damage: Double; var pierce: Bool; var life: Double = 1.6
     var hitIDs = Set<ObjectIdentifier>()
+    var bounces = 0
     init(node: SKNode, vel: CGPoint, friendly: Bool, damage: Double, pierce: Bool) {
         self.node = node; self.vel = vel; self.friendly = friendly; self.damage = damage; self.pierce = pierce
     }
@@ -60,9 +61,18 @@ final class GameScene: SKScene {
     var minimap = SKNode()
     var padAWas = false; var padBWas = false; var padMenuWas = false
     var pendingChapter = 1
+    var secretRoom: GridPos?
+    var shopGrace: Double = 0
+    var shotCount = 0
+    var dashHitIDs = Set<ObjectIdentifier>()
+    var shake: CGFloat = 0
+    var hitstop: Double = 0
+    var bossBarBG = SKShapeNode(); var bossBar = SKShapeNode(); var bossNameLabel = SKLabelNode()
+    var vignette = SKShapeNode()
+    var runKills = 0; var runDamageTaken = 0
 
     func count(_ id: String) -> Int { items.filter { $0 == id }.count }
-    var damage: Double { 1.0 + 0.45 * Double(count("power")) + 0.35 * Double(count("big")) }
+    var damage: Double { 1.0 + 0.45 * Double(count("power")) + 0.35 * Double(count("big")) + 2.0 * Double(count("glass")) }
     var fireInterval: Double { max(0.09, 0.28 - 0.045 * Double(count("rapid"))) }
     var moveSpeed: CGFloat { 300 + 35 * CGFloat(count("speed")) }
     var projectileCount: Int { 1 + count("twin") }
@@ -72,6 +82,7 @@ final class GameScene: SKScene {
         backgroundColor = SKColor(red: 0.03, green: 0.04, blue: 0.10, alpha: 1)
         addChild(world); addChild(hud); addChild(overlay)
         buildPlayer(); buildHUD(); showTitle()
+        GameAudio.shared.start()
     }
 
     // MARK: helpers
@@ -128,6 +139,16 @@ final class GameScene: SKScene {
             let l = label(text, size: name == "dash" ? 19 : 28); l.name = "hud:" + name; b.addChild(l); hud.addChild(b)
         }
         stickL = makeStick(); stickR = makeStick(); hud.addChild(stickL); hud.addChild(stickR)
+        bossBarBG = box(CGSize(width: 800, height: 26), SKColor(red: 0.25, green: 0, blue: 0, alpha: 0.85), radius: 8)
+        bossBarBG.position = CGPoint(x: W / 2, y: 48); bossBarBG.zPosition = 62; bossBarBG.isHidden = true; hud.addChild(bossBarBG)
+        bossBar = box(CGSize(width: 792, height: 18), .red, radius: 6)
+        bossBar.position = CGPoint(x: W / 2, y: 48); bossBar.zPosition = 63; bossBar.isHidden = true; hud.addChild(bossBar)
+        bossNameLabel = label("", size: 24, color: .yellow)
+        bossNameLabel.position = CGPoint(x: W / 2, y: 82); bossNameLabel.zPosition = 63; bossNameLabel.isHidden = true; hud.addChild(bossNameLabel)
+        vignette = SKShapeNode(rectOf: CGSize(width: W, height: H))
+        vignette.position = CGPoint(x: W / 2, y: H / 2); vignette.fillColor = .clear
+        vignette.strokeColor = SKColor.black.withAlphaComponent(0.55); vignette.lineWidth = 90
+        vignette.zPosition = 55; hud.addChild(vignette)
         hud.isHidden = true
     }
     func makeStick() -> SKNode {
@@ -171,7 +192,8 @@ final class GameScene: SKScene {
                    color: unlockedCh ? SKColor(red: 0.35, green: 0.10, blue: 0.65, alpha: 0.95) : SKColor.darkGray)
             y -= 72
         }
-        button("HOW TO PLAY", name: "help", at: CGPoint(x: W / 2, y: y), width: 300)
+        button("HOW TO PLAY", name: "help", at: CGPoint(x: W / 2, y: y), width: 300); y -= 72
+        button(GameAudio.shared.muted ? "🔇 SOUND OFF" : "🔊 SOUND ON", name: "mute", at: CGPoint(x: W / 2, y: y), width: 300)
         let info = label("Wins \(progress.wins)   •   Best floor \(progress.bestFloor)   •   Runs \(progress.runs)   •   Touch + controller supported", size: 22, color: SKColor.white.withAlphaComponent(0.8))
         info.position = CGPoint(x: W / 2, y: 42); overlay.addChild(info)
     }
@@ -185,6 +207,8 @@ final class GameScene: SKScene {
             "Items stack. Bosses guard the portal to the next floor.",
             "3 chapters × 3 floors. Beat a chapter boss to unlock the next chapter.",
             "Your run auto-saves. Death ends the run — that's the roguelike deal.",
+            "Secret rooms hide behind cracked walls — bomb a wall touching 3+ rooms.",
+            "Healers mend badniks, bombers explode, turrets snipe. Kill healers first.",
         ]
         for (i, line) in lines.enumerated() {
             let l = label(line, size: 26, bold: false); l.position = CGPoint(x: W / 2, y: 405 - CGFloat(i) * 48); overlay.addChild(l)
@@ -209,11 +233,12 @@ final class GameScene: SKScene {
         button("RESUME", name: "resume", at: CGPoint(x: W / 2, y: 395))
         button("SAVE & TITLE", name: "title", at: CGPoint(x: W / 2, y: 320))
         button("ABANDON RUN", name: "abandon", at: CGPoint(x: W / 2, y: 245), color: SKColor(red: 0.6, green: 0.1, blue: 0.1, alpha: 0.95))
+        button(GameAudio.shared.muted ? "🔇 SOUND OFF" : "🔊 SOUND ON", name: "mute", at: CGPoint(x: W / 2, y: 170), width: 300)
     }
     func showEnd(victory: Bool) {
         mode = victory ? .victory : .gameOver
         backdrop(victory ? "REALITY RESTORED!" : "SHATTERED…", subtitle: victory ? "The sky is whole again. You ran it back together." : "The maze keeps your rings. Run it again.")
-        let stats = label("Chapter \(chapter) • Floor \(floor) • Rings \(rings) • Items \(items.count)", size: 30)
+        let stats = label("Chapter \(chapter) • Floor \(floor) • Rings \(rings) • Items \(items.count) • Kills \(runKills)", size: 30)
         stats.position = CGPoint(x: W / 2, y: 390); overlay.addChild(stats)
         button("NEW RUN", name: "new1", at: CGPoint(x: W / 2, y: 300))
         button("TITLE", name: "title", at: CGPoint(x: W / 2, y: 225), width: 300)
@@ -232,9 +257,19 @@ final class GameScene: SKScene {
         seed = s.seed; chapter = s.chapter; floor = s.floor; hp = s.hp; maxHp = s.maxHp
         rings = s.rings; keys = s.keys; bombs = s.bombs; items = s.items
         beginFloor()
+        func parse(_ list: [String]?) -> Set<GridPos> {
+            Set((list ?? []).compactMap { str in
+                let parts = str.split(separator: ",").compactMap { Int($0) }
+                return parts.count == 2 ? GridPos(x: parts[0], y: parts[1]) : nil
+            })
+        }
+        cleared.formUnion(parse(s.clearedRooms)); claimed.formUnion(parse(s.claimedRooms)); unlocked.formUnion(parse(s.unlockedRooms))
+        loadRoom(current)
     }
     func saveRun() {
-        SaveStore.saveRun(RunSave(seed: seed, chapter: chapter, floor: floor, hp: hp, maxHp: maxHp, rings: rings, keys: keys, bombs: bombs, items: items))
+        SaveStore.saveRun(RunSave(seed: seed, chapter: chapter, floor: floor, hp: hp, maxHp: maxHp, rings: rings, keys: keys, bombs: bombs, items: items,
+            clearedRooms: cleared.map { "\($0.x),\($0.y)" }, claimedRooms: claimed.map { "\($0.x),\($0.y)" },
+            unlockedRooms: unlocked.map { "\($0.x),\($0.y)" }))
         progress.bestFloor = max(progress.bestFloor, floor); SaveStore.saveProgress(progress)
     }
     func beginFloor() {
@@ -255,14 +290,30 @@ final class GameScene: SKScene {
         }
         let sorted = rooms.keys.filter { $0 != .zero }.sorted { $0.manhattan > $1.manhattan }
         if let boss = sorted.first { rooms[boss] = .boss }
-        let rest = sorted.dropFirst().shuffled()
-        if let treasure = rest.first { rooms[treasure] = .treasure }
-        if rest.count > 1 { rooms[rest[1]] = .shop }
+        let rest = Array(sorted.dropFirst())
+        func neighborCount(_ p: GridPos) -> Int {
+            [(1, 0), (-1, 0), (0, 1), (0, -1)].filter { rooms[p.moved($0.0, $0.1)] != nil }.count
+        }
+        let deadEnds = rest.filter { neighborCount($0) == 1 }.shuffled()
+        let pool = deadEnds.count >= 2 ? deadEnds : rest.shuffled()
+        if let treasure = pool.first { rooms[treasure] = .treasure }
+        if let shop = pool.first(where: { $0 != pool.first }) ?? rest.dropFirst().first { rooms[shop] = .shop }
+        // Secret room: empty cell touching 3+ rooms, opened by bombing its wall.
+        secretRoom = nil
+        var cellCounts: [GridPos: Int] = [:]
+        for pos in rooms.keys {
+            for dir in [(1, 0), (-1, 0), (0, 1), (0, -1)] {
+                let cell = pos.moved(dir.0, dir.1)
+                if rooms[cell] == nil { cellCounts[cell, default: 0] += 1 }
+            }
+        }
+        secretRoom = cellCounts.first { $0.value >= 3 }?.key
         current = .zero; cleared = [.zero]; visited = [.zero]; unlocked = []; claimed = []
         mode = .playing; clearOverlay(); hud.isHidden = false
         player.position = CGPoint(x: W / 2, y: H / 2)
         loadRoom(.zero)
         showBanner("CHAPTER \(chapter) — FLOOR \(floor)")
+        GameAudio.shared.startMusic(chapter: chapter)
         saveRun()
     }
     func roomSeed(_ pos: GridPos) -> UInt64 {
@@ -271,7 +322,7 @@ final class GameScene: SKScene {
     func doorsOpen() -> Bool { enemies.isEmpty }
 
     func loadRoom(_ pos: GridPos) {
-        current = pos; visited.insert(pos)
+        current = pos; visited.insert(pos); shopGrace = 0.7
         world.removeAllChildren(); enemies = []; projectiles = []; pickups = []; obstacles = []; particles = []; portal = nil
         let pal = palette()
         let floorNode = box(roomRect.size, pal.floor, radius: 0)
@@ -323,7 +374,11 @@ final class GameScene: SKScene {
             for _ in 0..<obstacleCount {
                 let p = CGPoint(x: CGFloat(rng.range(Int(roomRect.minX) + 130, Int(roomRect.maxX) - 130)),
                                 y: CGFloat(rng.range(Int(roomRect.minY) + 100, Int(roomRect.maxY) - 100)))
-                if p.distance(to: player.position) < 150 { continue }
+                if p.distance(to: player.position) < 170 { continue }
+                // keep door corridors + entry points clear, never overlap crates
+                if abs(p.y - roomRect.midY) < 95 && (p.x < roomRect.minX + 340 || p.x > roomRect.maxX - 340) { continue }
+                if abs(p.x - roomRect.midX) < 95 && (p.y < roomRect.minY + 260 || p.y > roomRect.maxY - 260) { continue }
+                if obstacles.contains(where: { hypot($0.rect.midX - p.x, $0.rect.midY - p.y) < 125 }) { continue }
                 addObstacle(at: p, destructible: rng.chance(0.5), pal: pal)
             }
         }
@@ -399,18 +454,23 @@ final class GameScene: SKScene {
     }
     func pickEnemyKind(_ rng: inout RNG) -> String {
         let roll = rng.double()
-        if floor >= 4 && roll < 0.14 { return "tank" }
-        if roll < 0.34 { return "chaser" }
-        if roll < 0.56 { return "shooter" }
-        if roll < 0.76 { return "dasher" }
-        if roll < 0.90 { return "splitter" }
+        if floor >= 4 && roll < 0.12 { return "tank" }
+        if floor >= 3 && roll < 0.20 { return "turret" }
+        if floor >= 2 && roll < 0.28 { return "weaver" }
+        if floor >= 5 && roll < 0.34 { return "bomber" }
+        if floor >= 6 && roll < 0.39 { return "healer" }
+        if roll < 0.58 { return "chaser" }
+        if roll < 0.74 { return "shooter" }
+        if roll < 0.87 { return "dasher" }
+        if roll < 0.95 { return "splitter" }
         return "orbiter"
     }
     func spawnPos(_ rng: inout RNG) -> CGPoint {
         for _ in 0..<20 {
             let p = CGPoint(x: CGFloat(rng.range(Int(roomRect.minX) + 90, Int(roomRect.maxX) - 90)),
                             y: CGFloat(rng.range(Int(roomRect.minY) + 80, Int(roomRect.maxY) - 80)))
-            if p.distance(to: player.position) > 240 { return p }
+            if p.distance(to: player.position) > 240 &&
+               !obstacles.contains(where: { $0.rect.insetBy(dx: -40, dy: -40).contains(p) }) { return p }
         }
         return CGPoint(x: roomRect.minX + 120, y: roomRect.maxY - 120)
     }
@@ -428,10 +488,11 @@ final class GameScene: SKScene {
         return n
     }
     func spawnEnemy(kind: String, rng: inout RNG, at pos: CGPoint? = nil) {
-        let scale = 1.0 + 0.22 * Double(floor - 1)
+        let scale = 1.0 + 0.16 * Double(floor - 1)
         let stats: [String: (hp: Double, r: CGFloat, speed: CGFloat)] = [
             "chaser": (3, 28, 118), "shooter": (3, 27, 82), "dasher": (2.5, 26, 95),
             "tank": (12, 44, 55), "splitter": (4, 32, 90), "orbiter": (3, 27, 105), "mini": (1.5, 19, 140),
+            "turret": (5, 30, 0), "weaver": (3, 26, 150), "bomber": (2, 26, 130), "healer": (4, 27, 95),
         ]
         let s = stats[kind] ?? (3, 28, 100)
         let node = makeEnemyNode(kind: kind, radius: s.r)
@@ -440,12 +501,17 @@ final class GameScene: SKScene {
         enemies.append(Enemy(node: node, kind: kind, hp: s.hp * scale, radius: s.r, speed: s.speed + CGFloat(floor * 4)))
     }
     func spawnBoss() {
-        let hpValue = (42.0 + 26.0 * Double(chapter - 1)) * (1.0 + 0.12 * Double((floor - 1) % 3))
+        let hpValue = (38.0 + 22.0 * Double(chapter - 1)) * (1.0 + 0.10 * Double((floor - 1) % 3))
         let node = makeEnemyNode(kind: "boss", radius: 72)
         node.position = CGPoint(x: W / 2, y: H / 2 + 130)
         world.addChild(node)
         enemies.append(Enemy(node: node, kind: "boss", hp: hpValue, radius: 72, speed: 72))
         showBanner("💀 \(bossNames[chapter - 1])")
+        GameAudio.shared.boss(); shake = 14
+        if let sprite = node.childNode(withName: "sprite") as? SKSpriteNode, chapter > 1 {
+            sprite.color = chapter == 2 ? .orange : .magenta
+            sprite.colorBlendFactor = 0.35
+        }
     }
     func spawnPortal() {
         let ring = PixelArt.sprite(PixelArt.ring(), size: CGSize(width: 150, height: 135))
@@ -485,8 +551,17 @@ final class GameScene: SKScene {
 
     // MARK: update
     override func update(_ currentTime: TimeInterval) {
-        let dt = lastTime == 0 ? 0.016 : min(0.05, currentTime - lastTime)
+        var dt = lastTime == 0 ? 0.016 : min(0.05, currentTime - lastTime)
         lastTime = currentTime
+        if hitstop > 0 { hitstop -= dt; dt *= 0.12 }
+        if shake > 0.3 {
+            world.position = CGPoint(x: CGFloat.random(in: -shake...shake), y: CGFloat.random(in: -shake...shake))
+            shake *= 0.86
+        } else { world.position = .zero; shake = 0 }
+        shopGrace -= dt
+        vignette.strokeColor = hp <= 2 && mode == .playing
+            ? SKColor.red.withAlphaComponent(0.35 + 0.25 * sin(CGFloat(currentTime * 6)))
+            : SKColor.black.withAlphaComponent(0.55)
         pollController()
         guard mode == .playing else { return }
         if bannerTimer > 0 { bannerTimer -= dt; if bannerTimer <= 0 { bannerLabel.text = "" } }
@@ -514,13 +589,23 @@ final class GameScene: SKScene {
         if dashTime > 0 { dashTime -= dt }
         if move.length > 0.12 {
             let dir = move.normalized
-            player.zRotation = atan2(dir.y, dir.x) - .pi / 2
             tryMovePlayer(by: dir * (speed * CGFloat(dt) * min(1, move.length)))
             if dashTime > 0 { spawnParticles(at: player.position, color: .cyan, count: 2) }
         }
         if touchShoot.length > 0.25 && shootCooldown <= 0 {
             shoot(direction: touchShoot.normalized)
             shootCooldown = fireInterval
+        }
+        if count("orbit") > 0 {
+            for e in enemies {
+                for i in 0..<2 {
+                    let a = CGFloat(currentTime * 3.2) + CGFloat(i) * .pi
+                    let o = CGPoint(x: player.position.x + cos(a) * 95, y: player.position.y + sin(a) * 95)
+                    if o.distance(to: e.node.position) < e.radius + 20 && e.timer > 0.5 {
+                        damageEnemy(e, amount: 1.2, knock: (e.node.position - player.position).normalized)
+                    }
+                }
+            }
         }
         updateEnemies(dt)
         updateProjectiles(dt)
@@ -576,6 +661,7 @@ final class GameScene: SKScene {
             }
         }
         player.position = entry
+        GameAudio.shared.door()
         loadRoom(target)
         saveRun()
     }
@@ -593,15 +679,18 @@ final class GameScene: SKScene {
             hp = min(maxHp, hp + 2)
             showBanner("CHAPTER \(chapter): \(chapterNames[chapter - 1])")
         } else {
-            floor += 1; hp = min(maxHp, hp + 1)
+            floor += 1; hp = min(maxHp, hp + 2)
         }
         player.position = CGPoint(x: W / 2, y: H / 2)
         beginFloor()
     }
     func shoot(direction: CGPoint) {
+        shotCount += 1
+        GameAudio.shared.shoot()
+        let total = projectileCount + (count("echo") > 0 && shotCount % 5 == 0 ? 2 : 0)
         let baseAngle = atan2(direction.y, direction.x)
-        for i in 0..<projectileCount {
-            let offset = (CGFloat(i) - CGFloat(projectileCount - 1) / 2) * 0.13
+        for i in 0..<total {
+            let offset = (CGFloat(i) - CGFloat(total - 1) / 2) * 0.13
             let a = baseAngle + offset
             let dir = CGPoint(x: cos(a), y: sin(a))
             let r: CGFloat = 13 + 4 * CGFloat(count("big"))
@@ -610,7 +699,9 @@ final class GameScene: SKScene {
             n.position = player.position + dir * 34
             n.run(SKAction.repeatForever(SKAction.rotate(byAngle: .pi * 2, duration: 0.35)))
             world.addChild(n)
-            projectiles.append(Projectile(node: n, vel: dir * 720, friendly: true, damage: damage, pierce: count("pierce") > 0))
+            let proj = Projectile(node: n, vel: dir * 720, friendly: true, damage: damage, pierce: count("pierce") > 0)
+            proj.bounces = count("bounce")
+            projectiles.append(proj)
         }
     }
     func enemyShoot(from pos: CGPoint, direction: CGPoint, speed: CGFloat = 300) {
@@ -637,8 +728,23 @@ final class GameScene: SKScene {
             let dist = max(1, toPlayer.length); let dir = toPlayer.normalized
             var vel: CGPoint = .zero
             switch e.kind {
-            case "chaser", "mini", "tank", "splitter":
+            case "chaser", "mini", "tank", "splitter", "bomber":
                 vel = dir * e.speed
+            case "weaver":
+                let tangent = CGPoint(x: -dir.y, y: dir.x)
+                vel = (dir + tangent * CGFloat(sin(e.timer * 6)) * 0.9) * e.speed
+            case "turret":
+                vel = .zero
+                if e.shootTimer <= 0 { enemyShoot(from: e.node.position, direction: dir, speed: 320); e.shootTimer = 1.9 }
+            case "healer":
+                vel = dist < 320 ? dir * -e.speed : dir * (e.speed * 0.6)
+                if e.shootTimer <= 0 {
+                    e.shootTimer = 2.2
+                    for other in enemies where other !== e && other.node.position.distance(to: e.node.position) < 260 {
+                        other.hp = min(other.maxHp, other.hp + 1.5)
+                        spawnSparkle(at: other.node.position)
+                    }
+                }
             case "shooter":
                 vel = dist < 300 ? dir * -e.speed : (dist > 430 ? dir * e.speed : CGPoint(x: -dir.y, y: dir.x) * e.speed * 0.6)
                 if e.shootTimer <= 0 { enemyShoot(from: e.node.position, direction: dir); e.shootTimer = Double.random(in: 1.6...2.4) }
@@ -660,6 +766,12 @@ final class GameScene: SKScene {
                         let a = CGFloat(i) / CGFloat(shots) * .pi * 2 + CGFloat(e.timer)
                         enemyShoot(from: e.node.position, direction: CGPoint(x: cos(a), y: sin(a)), speed: enraged ? 300 : 255)
                     }
+                    if chapter >= 2 {
+                        for i in -1...1 {
+                            let a = atan2(dir.y, dir.x) + CGFloat(i) * 0.22
+                            enemyShoot(from: e.node.position, direction: CGPoint(x: cos(a), y: sin(a)), speed: 360)
+                        }
+                    }
                     enemyShoot(from: e.node.position, direction: dir, speed: 380)
                     e.shootTimer = enraged ? 1.7 : 2.4
                 }
@@ -672,15 +784,32 @@ final class GameScene: SKScene {
                 }
             default: vel = dir * e.speed
             }
+            for other in enemies where other !== e {
+                let d = e.node.position.distance(to: other.node.position)
+                if d > 0 && d < e.radius + other.radius {
+                    vel = vel + (e.node.position - other.node.position).normalized * 60
+                }
+            }
             var p = e.node.position + vel * CGFloat(dt)
             p.x = max(roomRect.minX + e.radius, min(roomRect.maxX - e.radius, p.x))
             p.y = max(roomRect.minY + e.radius, min(roomRect.maxY - e.radius, p.y))
-            for o in obstacles where o.rect.insetBy(dx: -e.radius + 8, dy: -e.radius + 8).contains(p) {
-                p = e.node.position
+            for o in obstacles {
+                let bounds = o.rect.insetBy(dx: -e.radius + 8, dy: -e.radius + 8)
+                if bounds.contains(p) {
+                    // slide along the crate instead of freezing forever
+                    let tryX = CGPoint(x: p.x, y: e.node.position.y)
+                    let tryY = CGPoint(x: e.node.position.x, y: p.y)
+                    if !bounds.contains(tryX) { p = tryX }
+                    else if !bounds.contains(tryY) { p = tryY }
+                    else { p = e.node.position }
+                }
             }
             e.node.position = p
             if dist < e.radius + 24 && dashTime <= 0 { hurtPlayer() }
-            else if dist < e.radius + 24 && dashTime > 0 { damageEnemy(e, amount: damage * 0.8, knock: dir * -1) }
+            else if dist < e.radius + 24 && dashTime > 0 && !dashHitIDs.contains(ObjectIdentifier(e)) {
+                dashHitIDs.insert(ObjectIdentifier(e))
+                damageEnemy(e, amount: damage * (0.8 + 0.6 * Double(count("boots"))), knock: dir * -1)
+            }
         }
     }
     func updateProjectiles(_ dt: Double) {
@@ -693,7 +822,16 @@ final class GameScene: SKScene {
             }
             p.node.position = p.node.position + p.vel * CGFloat(dt)
             let pos = p.node.position
-            if p.life <= 0 || !roomRect.insetBy(dx: -30, dy: -30).contains(pos) { deadProjectiles.append(p); continue }
+            if p.life <= 0 { deadProjectiles.append(p); continue }
+            if !roomRect.insetBy(dx: -30, dy: -30).contains(pos) {
+                if p.bounces > 0 {
+                    p.bounces -= 1
+                    if pos.x < roomRect.minX || pos.x > roomRect.maxX { p.vel.x *= -1 }
+                    if pos.y < roomRect.minY || pos.y > roomRect.maxY { p.vel.y *= -1 }
+                    p.node.position = CGPoint(x: min(max(pos.x, roomRect.minX), roomRect.maxX),
+                                              y: min(max(pos.y, roomRect.minY), roomRect.maxY))
+                } else { deadProjectiles.append(p); continue }
+            }
             var consumed = false
             for o in obstacles where o.rect.contains(pos) {
                 if o.hp < 9000 { o.hp -= 1; if o.hp <= 0 { destroyObstacle(o) } }
@@ -720,28 +858,35 @@ final class GameScene: SKScene {
         if enemies.isEmpty && !cleared.contains(current) && (rooms[current] == .normal || rooms[current] == .boss) {
             cleared.insert(current)
             showMessage("Room clear! Doors open.")
+            GameAudio.shared.clear()
             dropRewards(boss: rooms[current] == .boss)
             if rooms[current] == .boss { spawnPortal() }
-            loadRoomKeepPlayer()
+            // doors just open — reloading the room reset crates/pickups
             saveRun()
         }
     }
-    func loadRoomKeepPlayer() {
-        let pos = player.position
-        let keepPickups = pickups.map { ($0.kind, $0.itemID, $0.price, $0.node.position) }
-        loadRoom(current)
-        player.position = pos
-        for (kind, itemID, price, p) in keepPickups { addPickup(kind: kind, itemID: itemID, price: price, at: p) }
-    }
     func damageEnemy(_ e: Enemy, amount: Double, knock: CGPoint) {
         e.hp -= amount; e.flash = 0.08
+        GameAudio.shared.hit()
+        let dmg = label("\(Int(amount.rounded()))", size: 24, color: .yellow)
+        dmg.position = e.node.position + CGPoint(x: CGFloat.random(in: -18...18), y: e.radius + 26)
+        dmg.zPosition = 40; world.addChild(dmg)
+        dmg.run(SKAction.sequence([SKAction.moveBy(x: 0, y: 46, duration: 0.55),
+                                   SKAction.fadeOut(withDuration: 0.2), SKAction.removeFromParent()]))
         if e.kind != "boss" && e.kind != "tank" {
             e.node.position = e.node.position + knock * 16
         }
         spawnParticles(at: e.node.position, color: .yellow, count: 3)
     }
     func killEnemy(_ e: Enemy) {
+        runKills += 1
+        GameAudio.shared.kill()
+        if e.kind == "boss" { shake = 18; hitstop = 0.12 }
         spawnParticles(at: e.node.position, color: .red, count: e.kind == "boss" ? 40 : 12)
+        if e.kind == "bomber" && e.node.position.distance(to: player.position) < 120 { hurtPlayer() }
+        if count("vamp") > 0 && Double.random(in: 0...1) < 0.08 && hp < maxHp {
+            hp += 1; showMessage("♠ Vampire Fang healed you")
+        }
         e.node.removeFromParent()
         if e.kind == "splitter" {
             var rng = RNG(seed: UInt64.random(in: 1...UInt64.max / 2))
@@ -759,7 +904,7 @@ final class GameScene: SKScene {
     }
     func dropRewards(boss: Bool) {
         let center = CGPoint(x: W / 2, y: H / 2)
-        let ringCount = boss ? 8 : Int.random(in: 1...4)
+        let ringCount = boss ? 6 : Int.random(in: 1...3)
         for i in 0..<ringCount {
             let a = CGFloat(i) / CGFloat(max(1, ringCount)) * .pi * 2
             addPickup(kind: "ring", at: center + CGPoint(x: cos(a) * 70, y: sin(a) * 55))
@@ -781,7 +926,8 @@ final class GameScene: SKScene {
             spawnParticles(at: player.position, color: .cyan, count: 16)
             return
         }
-        hp -= 1; invuln = 1.1
+        hp -= 1; invuln = 1.1; runDamageTaken += 1
+        GameAudio.shared.hurt(); shake = 12; hitstop = 0.05
         spawnParticles(at: player.position, color: .red, count: 14)
         if hp <= 0 {
             SaveStore.saveRun(nil); hud.isHidden = true
@@ -797,7 +943,7 @@ final class GameScene: SKScene {
             }
             guard dist < 52 else { continue }
             switch p.kind {
-            case "ring": rings += 1; collected.append(p); spawnSparkle(at: p.node.position)
+            case "ring": rings += 1; collected.append(p); spawnSparkle(at: p.node.position); GameAudio.shared.ring()
             case "heart": if hp < maxHp { hp += 1; collected.append(p); showMessage("♥ +1") }
             case "key": keys += 1; collected.append(p); showMessage("🔑 +1 key")
             case "bomb": bombs += 1; collected.append(p); showMessage("💣 +1 bomb")
@@ -805,7 +951,10 @@ final class GameScene: SKScene {
                 if let id = p.itemID { gainItem(id) }
                 claimed.insert(current); collected.append(p)
             case "shopItem", "shopHeart", "shopKey", "shopBomb":
+                if shopGrace > 0 { break }
+                if p.kind == "shopHeart" && hp >= maxHp { break }
                 if rings >= p.price {
+                    GameAudio.shared.buy()
                     rings -= p.price
                     if p.kind == "shopItem", let id = p.itemID { gainItem(id) }
                     if p.kind == "shopHeart" { hp = min(maxHp, hp + 2); showMessage("♥ Healed") }
@@ -824,7 +973,9 @@ final class GameScene: SKScene {
     }
     func gainItem(_ id: String) {
         items.append(id)
+        GameAudio.shared.item()
         if id == "heart" { maxHp += 2; hp = min(maxHp, hp + 2) }
+        if id == "glass" { maxHp = max(2, maxHp - 2); hp = min(hp, maxHp) }
         if id == "shield" { shieldReady = true }
         let def = allItems.first { $0.id == id }
         showMessage("\(def?.symbol ?? "") \(def?.name ?? id) — \(def?.desc ?? "")")
@@ -856,7 +1007,9 @@ final class GameScene: SKScene {
     }
     func doDash() {
         guard mode == .playing && dashCooldown <= 0 else { return }
-        dashTime = 0.22
+        dashTime = 0.22 + 0.06 * Double(count("boots"))
+        dashHitIDs.removeAll()
+        GameAudio.shared.dash()
         dashCooldown = max(0.45, 1.15 - 0.25 * Double(count("dash")))
         invuln = max(invuln, 0.28)
         spawnParticles(at: player.position, color: .cyan, count: 12)
@@ -867,7 +1020,20 @@ final class GameScene: SKScene {
             return
         }
         bombs -= 1
+        GameAudio.shared.bomb(); shake = 16
         spawnParticles(at: player.position, color: .orange, count: 36)
+        if let secret = secretRoom, rooms[secret] == nil,
+           abs(secret.x - current.x) + abs(secret.y - current.y) == 1 {
+            let nearWall = secret.x > current.x ? player.position.x > roomRect.maxX - 160
+                : secret.x < current.x ? player.position.x < roomRect.minX + 160
+                : secret.y > current.y ? player.position.y > roomRect.maxY - 160
+                : player.position.y < roomRect.minY + 160
+            if nearWall {
+                rooms[secret] = .treasure
+                showMessage("💥 Secret room opened!")
+                loadRoom(current)
+            }
+        }
         for e in enemies where e.node.position.distance(to: player.position) < 210 {
             damageEnemy(e, amount: 6, knock: (e.node.position - player.position).normalized)
         }
@@ -884,10 +1050,17 @@ final class GameScene: SKScene {
         hudLabel.fontColor = hp <= 2 ? .red : .white
         let shield = count("shield") > 0 ? (shieldReady ? "  🫧" : "  🫧…") : ""
         statsLabel.text = "CH \(chapter) \(chapterNames[chapter - 1]) • FLOOR \(floor)/9\(shield)  \(items.map { id in allItems.first { $0.id == id }?.symbol ?? "" }.joined(separator: " "))"
+        if let boss = enemies.first(where: { $0.kind == "boss" }) {
+            bossBarBG.isHidden = false; bossBar.isHidden = false; bossNameLabel.isHidden = false
+            bossNameLabel.text = bossNames[chapter - 1]
+            bossBar.xScale = CGFloat(max(0, boss.hp / boss.maxHp))
+        } else {
+            bossBarBG.isHidden = true; bossBar.isHidden = true; bossNameLabel.isHidden = true
+        }
         minimap.removeAllChildren()
         let cell: CGFloat = 17
         let origin = CGPoint(x: W - 205, y: H - 118)
-        for (pos, type) in rooms where visited.contains(pos) || pos == current {
+        for (pos, type) in rooms where visited.contains(pos) || pos == current || type == .boss || type == .treasure || type == .shop {
             let color: SKColor = pos == current ? .white : (type == .boss ? .red : (type == .treasure ? .yellow : (type == .shop ? .cyan : SKColor.white.withAlphaComponent(0.45))))
             let sq = box(CGSize(width: cell - 3, height: cell - 3), color, radius: 3)
             sq.position = CGPoint(x: origin.x + CGFloat(pos.x) * cell, y: origin.y + CGFloat(pos.y) * cell)
@@ -922,6 +1095,9 @@ final class GameScene: SKScene {
         case "title": if mode == .paused { saveRun() }; showTitle()
         case "resume": mode = .playing; clearOverlay()
         case "abandon": SaveStore.saveRun(nil); showTitle()
+        case "mute":
+            GameAudio.shared.muted.toggle()
+            if mode == .paused { showPause() } else { showTitle() }
         default: break
         }
     }
