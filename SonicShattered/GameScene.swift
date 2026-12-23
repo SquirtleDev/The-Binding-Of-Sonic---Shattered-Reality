@@ -107,7 +107,7 @@ final class GameScene: SKScene {
 
     func buildPlayer() {
         player = SKNode(); player.zPosition = 20
-        let sprite = PixelArt.sprite(PixelArt.player(frame: 0), size: CGSize(width: 84, height: 76))
+        let sprite = PixelArt.sprite(PixelArt.player(frame: 0), size: CGSize(width: 96, height: 84))
         sprite.name = "sprite"
         player.addChild(sprite)
         player.position = CGPoint(x: W / 2, y: H / 2)
@@ -148,8 +148,14 @@ final class GameScene: SKScene {
             let star = circle(CGFloat(r.range(1, 4)), SKColor.white.withAlphaComponent(0.7))
             star.position = CGPoint(x: CGFloat(r.range(20, 1310)), y: CGFloat(r.range(20, 730))); overlay.addChild(star)
         }
-        let ring = SKShapeNode(circleOfRadius: 95); ring.strokeColor = .yellow; ring.lineWidth = 16; ring.fillColor = .clear
+        let ring = PixelArt.sprite(PixelArt.ring(), size: CGSize(width: 230, height: 205))
         ring.position = CGPoint(x: W / 2, y: 560); overlay.addChild(ring)
+        for i in 0..<28 {
+            let sq = box(CGSize(width: 48, height: 24), i % 2 == 0 ? SKColor(red: 0.55, green: 0.36, blue: 0.18, alpha: 1) : SKColor(red: 0.92, green: 0.78, blue: 0.52, alpha: 1), radius: 0)
+            sq.strokeColor = .clear; sq.position = CGPoint(x: 24 + CGFloat(i) * 48, y: 12); overlay.addChild(sq)
+            let sq2 = box(CGSize(width: 48, height: 24), i % 2 == 0 ? SKColor(red: 0.92, green: 0.78, blue: 0.52, alpha: 1) : SKColor(red: 0.55, green: 0.36, blue: 0.18, alpha: 1), radius: 0)
+            sq2.strokeColor = .clear; sq2.position = CGPoint(x: 24 + CGFloat(i) * 48, y: 36); overlay.addChild(sq2)
+        }
         let t = label(title, size: 64, color: .yellow); t.position = CGPoint(x: W / 2, y: 555); overlay.addChild(t)
         let s = label(subtitle, size: 27, color: .cyan); s.position = CGPoint(x: W / 2, y: 492); overlay.addChild(s)
     }
@@ -292,6 +298,22 @@ final class GameScene: SKScene {
             dot.position = CGPoint(x: CGFloat(speckle.range(Int(roomRect.minX) + 16, Int(roomRect.maxX) - 16)),
                                    y: CGFloat(speckle.range(Int(roomRect.minY) + 16, Int(roomRect.maxY) - 16)))
             world.addChild(dot)
+        }
+        // Genesis set dressing: checkered pillars + palms (chapter 1),
+        // pillars only in the ruin, crystal pillars in the void.
+        for corner in [CGPoint(x: roomRect.minX + 52, y: roomRect.maxY - 58), CGPoint(x: roomRect.maxX - 52, y: roomRect.maxY - 58),
+                       CGPoint(x: roomRect.minX + 52, y: roomRect.minY + 58), CGPoint(x: roomRect.maxX - 52, y: roomRect.minY + 58)] {
+            let pillar = PixelArt.sprite(PixelArt.pillar(), size: CGSize(width: 72, height: 96))
+            pillar.position = corner; pillar.alpha = 0.9
+            if chapter == 3 { pillar.color = .magenta; pillar.colorBlendFactor = 0.45 }
+            world.addChild(pillar)
+        }
+        if chapter == 1 {
+            for x: CGFloat in [roomRect.minX + 130, roomRect.maxX - 130] {
+                let palm = PixelArt.sprite(PixelArt.palm(), size: CGSize(width: 110, height: 96))
+                palm.position = CGPoint(x: x, y: roomRect.maxY - 62); palm.alpha = 0.95
+                world.addChild(palm)
+            }
         }
         drawWallsAndDoors(pal.wall)
         var rng = RNG(seed: roomSeed(pos))
@@ -446,8 +468,8 @@ final class GameScene: SKScene {
             n.addChild(PixelArt.sprite(PixelArt.bomb(), size: CGSize(width: 42, height: 42)))
         default:
             let def = allItems.first { $0.id == itemID }
-            let pedestal = box(CGSize(width: 76, height: 26), SKColor.darkGray, radius: 8); pedestal.position = CGPoint(x: 0, y: -34); n.addChild(pedestal)
-            let icon = PixelArt.sprite(PixelArt.itemIcon(itemID ?? "power"), size: CGSize(width: 58, height: 58))
+            let monitor = PixelArt.sprite(PixelArt.monitor(), size: CGSize(width: 92, height: 72)); monitor.position = CGPoint(x: 0, y: -6); n.addChild(monitor)
+            let icon = PixelArt.sprite(PixelArt.itemIcon(itemID ?? "power"), size: CGSize(width: 46, height: 46)); icon.position = CGPoint(x: 0, y: 2)
             icon.run(SKAction.repeatForever(SKAction.sequence([SKAction.scale(to: 1.15, duration: 0.45), SKAction.scale(to: 1.0, duration: 0.45)])))
             n.addChild(icon)
             let name = label(def?.name ?? "", size: 21); name.position = CGPoint(x: 0, y: -68); n.addChild(name)
@@ -475,7 +497,7 @@ final class GameScene: SKScene {
         if let sprite = player.childNode(withName: "sprite") as? SKSpriteNode {
             let moving = touchMove.length > 0.12
             let frame = moving ? (Int(currentTime * 10) % 2) : (Int(currentTime * 2) % 2)
-            sprite.texture = PixelArt.player(frame: frame)
+            sprite.texture = dashTime > 0 ? PixelArt.spin(frame: Int(currentTime * 18) % 2) : PixelArt.player(frame: frame)
             sprite.position.y = moving ? (frame == 0 ? 2 : -2) : 0
             if touchMove.x < -0.12 { sprite.xScale = -1 } else if touchMove.x > 0.12 { sprite.xScale = 1 }
         }
@@ -775,7 +797,7 @@ final class GameScene: SKScene {
             }
             guard dist < 52 else { continue }
             switch p.kind {
-            case "ring": rings += 1; collected.append(p)
+            case "ring": rings += 1; collected.append(p); spawnSparkle(at: p.node.position)
             case "heart": if hp < maxHp { hp += 1; collected.append(p); showMessage("♥ +1") }
             case "key": keys += 1; collected.append(p); showMessage("🔑 +1 key")
             case "bomb": bombs += 1; collected.append(p); showMessage("💣 +1 bomb")
@@ -807,6 +829,11 @@ final class GameScene: SKScene {
         let def = allItems.first { $0.id == id }
         showMessage("\(def?.symbol ?? "") \(def?.name ?? id) — \(def?.desc ?? "")")
         spawnParticles(at: player.position, color: .yellow, count: 20)
+    }
+    func spawnSparkle(at pos: CGPoint) {
+        let n = PixelArt.sprite(PixelArt.sparkle(), size: CGSize(width: 44, height: 44))
+        n.position = pos; n.zPosition = 31; world.addChild(n)
+        particles.append((n, CGPoint(x: 0, y: 55), 0.45))
     }
     func spawnParticles(at pos: CGPoint, color: SKColor, count: Int) {
         for _ in 0..<count {
